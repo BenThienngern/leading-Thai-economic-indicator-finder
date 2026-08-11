@@ -1,0 +1,30 @@
+{
+  "_note": "Per-MILLION-token USD prices for the budget tracker. VERIFY THESE against https://platform.claude.com/docs/en/pricing before a real run — the $10/run hard cap depends on them being right. cache_write_5m = 1.25x input (5-minute ephemeral cache, which is what the adapter uses); cache_write_1h = 2x input; cache_read = 0.1x input.",
+  "_updated": "2026-07-10",
+  "_pricing_caveats": {
+    "claude-sonnet-5": "Standard $3/$15 used here for safety (never undercount vs the hard cap). Intro pricing of $2/$10 per MTok applies through 2026-08-31; if you want the tracker to reflect intro pricing, lower input to 2.0 / output to 10.0 and recompute cache rates."
+  },
+  "models": {
+    "claude-opus-4-8": {
+      "input": 5.0,
+      "output": 25.0,
+      "cache_write_5m": 6.25,
+      "cache_write_1h": 10.0,
+      "cache_read": 0.5
+    },
+    "claude-sonnet-5": {
+      "input": 3.0,
+      "output": 15.0,
+      "cache_write_5m": 3.75,
+      "cache_write_1h": 6.0,
+      "cache_read": 0.3
+    },
+    "claude-haiku-4-5": {
+      "input": 1.0,
+      "output": 5.0,
+      "cache_write_5m": 1.25,
+      "cache_write_1h": 2.0,
+      "cache_read": 0.1
+    }
+  }
+}

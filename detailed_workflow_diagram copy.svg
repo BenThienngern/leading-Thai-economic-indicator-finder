@@ -1,0 +1,198 @@
+<svg viewBox="0 0 1560 1340" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrGray" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 z" fill="#475569"/></marker>
+    <marker id="arrPurple" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 z" fill="#9333ea"/></marker>
+    <marker id="arrGreen" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 z" fill="#16a34a"/></marker>
+    <marker id="arrRed" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 z" fill="#dc2626"/></marker>
+  </defs>
+
+  <rect x="0" y="0" width="1560" height="1340" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="780" y="36" text-anchor="middle" font-size="23" font-weight="bold" fill="#0f172a">Leading Indicators of Thai System Liquidity — Detailed Agent Pipeline</text>
+
+  <!-- Legend -->
+  <g font-size="11.5" fill="#334155">
+    <rect x="285" y="54" width="16" height="12" rx="2" fill="#eff6ff" stroke="#2563eb"/><text x="306" y="64">LLM agent</text>
+    <rect x="390" y="54" width="16" height="12" rx="2" fill="#f0fdf4" stroke="#16a34a"/><text x="411" y="64">deterministic script / data</text>
+    <rect x="575" y="54" width="16" height="12" rx="2" fill="#faf5ff" stroke="#9333ea" stroke-dasharray="3,2"/><text x="596" y="64">knowledge base / skill (prompt-cached)</text>
+    <rect x="835" y="54" width="16" height="12" rx="6" fill="#fffbeb" stroke="#d97706"/><text x="856" y="64">artifact passed downstream (token-efficient JSON)</text>
+    <line x1="1145" y1="60" x2="1175" y2="60" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/><text x="1182" y="64">feedback loop</text>
+  </g>
+
+  <!-- ===================== LEFT RAIL: STATIC DATA & TOOLS ===================== -->
+  <text x="205" y="100" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534" letter-spacing="1">STATIC DATA &amp; TOOLS</text>
+  <line x1="40" y1="108" x2="370" y2="108" stroke="#bbf7d0" stroke-width="2"/>
+
+  <g>
+    <rect x="40" y="218" width="330" height="90" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="55" y="240" font-size="13.5" font-weight="bold" fill="#14532d">SERIES CATALOG (metadata)</text>
+    <text x="55" y="260" font-size="11.5" fill="#1e3a29">Every available economic series:</text>
+    <text x="55" y="276" font-size="11.5" fill="#1e3a29">code · description · unit · frequency ·</text>
+    <text x="55" y="292" font-size="11.5" fill="#1e3a29">publication lag</text>
+  </g>
+  <g>
+    <rect x="40" y="378" width="330" height="64" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="55" y="400" font-size="13.5" font-weight="bold" fill="#14532d">extract.py</text>
+    <text x="55" y="420" font-size="11.5" fill="#1e3a29">series_code → API pull + data prep</text>
+    <text x="55" y="435" font-size="11.5" fill="#1e3a29">(easy data update)</text>
+  </g>
+  <g>
+    <rect x="40" y="490" width="330" height="96" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="55" y="512" font-size="13.5" font-weight="bold" fill="#14532d">quant_score.py (static)</text>
+    <text x="55" y="532" font-size="11.5" fill="#1e3a29">(X, Y) pair → scores + machine-readable report.</text>
+    <text x="55" y="548" font-size="11.5" fill="#1e3a29">Y-variant definitions and dated crisis windows</text>
+    <text x="55" y="564" font-size="11.5" fill="#1e3a29">are baked into this script — agents never</text>
+    <text x="55" y="580" font-size="11.5" fill="#1e3a29">improvise them</text>
+  </g>
+
+  <!-- ===================== RIGHT RAIL: KNOWLEDGE BASES ===================== -->
+  <text x="1355" y="100" text-anchor="middle" font-size="13" font-weight="bold" fill="#6b21a8" letter-spacing="1">KNOWLEDGE BASES / SKILLS</text>
+  <line x1="1190" y1="108" x2="1520" y2="108" stroke="#e9d5ff" stroke-width="2"/>
+
+  <g>
+    <rect x="1190" y="218" width="330" height="90" rx="6" fill="#faf5ff" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="1205" y="240" font-size="13.5" font-weight="bold" fill="#581c87">THAILAND ECON + THEORY KB</text>
+    <text x="1205" y="260" font-size="11.5" fill="#3b0764">Structure of the Thai economy, economic</text>
+    <text x="1205" y="276" font-size="11.5" fill="#3b0764">theory, transmission mechanisms between</text>
+    <text x="1205" y="292" font-size="11.5" fill="#3b0764">sectors, money and liquidity</text>
+  </g>
+  <g>
+    <rect x="1190" y="634" width="330" height="96" rx="6" fill="#faf5ff" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="1205" y="656" font-size="13.5" font-weight="bold" fill="#581c87">QUANT INTERPRETATION KB</text>
+    <text x="1205" y="676" font-size="11.5" fill="#3b0764">How to read each score / method +</text>
+    <text x="1205" y="692" font-size="11.5" fill="#3b0764">statistical pitfalls: spurious regression,</text>
+    <text x="1205" y="708" font-size="11.5" fill="#3b0764">structural breaks, COVID outliers,</text>
+    <text x="1205" y="724" font-size="11.5" fill="#3b0764">nonstationarity</text>
+  </g>
+  <g>
+    <rect x="1190" y="794" width="330" height="96" rx="6" fill="#faf5ff" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="1205" y="816" font-size="13.5" font-weight="bold" fill="#581c87">CRISIS EVENTS KB</text>
+    <text x="1205" y="836" font-size="11.5" fill="#3b0764">What happened in each crisis, how markets</text>
+    <text x="1205" y="852" font-size="11.5" fill="#3b0764">and liquidity moved, does the proposed</text>
+    <text x="1205" y="868" font-size="11.5" fill="#3b0764">candidate logically hold; dated windows</text>
+  </g>
+
+  <!-- ===================== CENTER PIPELINE ===================== -->
+
+  <!-- S0 DEFINE TARGET -->
+  <rect x="430" y="100" width="700" height="70" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="452" y="124" font-size="14.5" font-weight="bold" fill="#0f172a">0 · DEFINE TARGET (Y)</text>
+  <text x="452" y="144" font-size="12" fill="#1e293b">Y = broad money — proxy for system liquidity (switchable later)</text>
+  <text x="452" y="160" font-size="12" fill="#1e293b">Y variants fixed up front: growth · acceleration · turning points · spikes · crisis windows</text>
+
+  <line x1="780" y1="170" x2="780" y2="216" stroke="#475569" stroke-width="2" marker-end="url(#arrGray)"/>
+  <g><rect x="655" y="182" width="250" height="22" rx="11" fill="#fffbeb" stroke="#d97706"/><text x="780" y="197" text-anchor="middle" font-size="11.5" fill="#92400e">task definition + Y variants</text></g>
+
+  <!-- S1 PROPOSER -->
+  <rect x="430" y="218" width="700" height="112" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="455" cy="240" r="13" fill="#2563eb"/><text x="455" y="245" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">1</text>
+  <text x="476" y="245" font-size="14.5" font-weight="bold" fill="#1e3a8a">PROPOSER AGENT</text>
+  <text x="452" y="266" font-size="12" fill="#1e293b">Scans full catalog; proposes ~20 candidate X's with thoughtful economic rationale — may chain</text>
+  <text x="452" y="282" font-size="12" fill="#1e293b">multiple mechanisms. Components of Y are allowed if they plausibly move earlier.</text>
+  <text x="452" y="300" font-size="12" font-weight="bold" fill="#1e3a8a">Pre-registers a hypothesis per candidate: expected sign · lead horizon · mechanism · regime</text>
+  <text x="452" y="316" font-size="12" fill="#1e293b">(normal / spike / crisis) — so the quant stage tests hypotheses, not post-hoc stories</text>
+
+  <line x1="780" y1="330" x2="780" y2="376" stroke="#475569" stroke-width="2" marker-end="url(#arrGray)"/>
+  <g><rect x="565" y="343" width="430" height="22" rx="11" fill="#fffbeb" stroke="#d97706"/><text x="780" y="358" text-anchor="middle" font-size="11.5" fill="#92400e">candidates.json — 20 × { series_code, rationale, pre-registered hypothesis }</text></g>
+
+  <!-- S2 EXTRACTION -->
+  <rect x="430" y="378" width="700" height="64" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <circle cx="455" cy="400" r="13" fill="#16a34a"/><text x="455" y="405" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">2</text>
+  <text x="476" y="405" font-size="14.5" font-weight="bold" fill="#14532d">DATA EXTRACTION</text>
+  <text x="452" y="428" font-size="12" fill="#1e293b">extract.py runs per candidate: API pull, cleaning, frequency alignment, standard transforms</text>
+
+  <line x1="780" y1="442" x2="780" y2="488" stroke="#475569" stroke-width="2" marker-end="url(#arrGray)"/>
+  <g><rect x="665" y="455" width="230" height="22" rx="11" fill="#fffbeb" stroke="#d97706"/><text x="780" y="470" text-anchor="middle" font-size="11.5" fill="#92400e">prepped series X1 … X20 + Y</text></g>
+
+  <!-- S3 QUANT SCORING -->
+  <rect x="430" y="490" width="700" height="96" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <circle cx="455" cy="512" r="13" fill="#16a34a"/><text x="455" y="517" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">3</text>
+  <text x="476" y="517" font-size="14.5" font-weight="bold" fill="#14532d">QUANT SCORING</text>
+  <text x="452" y="538" font-size="12" fill="#1e293b">Static script scores every X–Y pair × Y-variant × lag range: lag correlation · Granger ·</text>
+  <text x="452" y="554" font-size="12" fill="#1e293b">out-of-sample forecast gain vs AR baseline · turning-point lead</text>
+  <text x="452" y="572" font-size="12" font-weight="bold" fill="#14532d">Multiple-testing guard: relationship must hold across split samples / rolling windows</text>
+
+  <line x1="780" y1="586" x2="780" y2="632" stroke="#475569" stroke-width="2" marker-end="url(#arrGray)"/>
+  <g><rect x="662" y="599" width="236" height="22" rx="11" fill="#fffbeb" stroke="#d97706"/><text x="780" y="614" text-anchor="middle" font-size="11.5" fill="#92400e">scores.json per X–Y pair</text></g>
+
+  <!-- S4 ANALYST -->
+  <rect x="430" y="634" width="700" height="112" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="455" cy="656" r="13" fill="#2563eb"/><text x="455" y="661" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">4</text>
+  <text x="476" y="661" font-size="14.5" font-weight="bold" fill="#1e3a8a">ANALYST / SCREENING AGENT</text>
+  <text x="452" y="682" font-size="12" fill="#1e293b">Reads scores against the pre-registered hypothesis. Two gates — BOTH must agree to pass:</text>
+  <text x="452" y="698" font-size="12" font-weight="bold" fill="#1e3a8a">1. deterministic numeric thresholds    2. LLM judgment (score rationale + quant coherence)</text>
+  <text x="452" y="716" font-size="12" fill="#1e293b">Screens out ~half. Writes plain-language explanation: “score … measures …, which shows …”</text>
+  <text x="452" y="732" font-size="12" fill="#1e293b">Publication lag: computed and flagged in the report — never a rejection reason</text>
+
+  <line x1="780" y1="746" x2="780" y2="792" stroke="#475569" stroke-width="2" marker-end="url(#arrGray)"/>
+  <g><rect x="590" y="759" width="380" height="22" rx="11" fill="#fffbeb" stroke="#d97706"/><text x="780" y="774" text-anchor="middle" font-size="11.5" fill="#92400e">analysis.json — survivors + plain-language quant notes</text></g>
+
+  <!-- S5 STRESS TEST -->
+  <rect x="430" y="794" width="700" height="96" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="455" cy="816" r="13" fill="#2563eb"/><text x="455" y="821" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">5</text>
+  <text x="476" y="821" font-size="14.5" font-weight="bold" fill="#1e3a8a">STRESS-TEST AGENT</text>
+  <text x="452" y="842" font-size="12" fill="#1e293b">Tests each survivor over fixed dated crisis windows: 1997 AFC · 2008 GFC · 2011 floods ·</text>
+  <text x="452" y="858" font-size="12" fill="#1e293b">2013 taper · 2020 COVID · 2022–23 tightening</text>
+  <text x="452" y="876" font-size="12" fill="#1e293b">Did the lead hold, invert, or break? Appends a crisis-behavior section per candidate</text>
+
+  <line x1="780" y1="890" x2="780" y2="936" stroke="#475569" stroke-width="2" marker-end="url(#arrGray)"/>
+  <g><rect x="632" y="903" width="296" height="22" rx="11" fill="#fffbeb" stroke="#d97706"/><text x="780" y="918" text-anchor="middle" font-size="11.5" fill="#92400e">stress.json — crisis behavior appended</text></g>
+
+  <!-- S6 REVIEWER -->
+  <rect x="430" y="938" width="700" height="96" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="455" cy="960" r="13" fill="#2563eb"/><text x="455" y="965" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">6</text>
+  <text x="476" y="965" font-size="14.5" font-weight="bold" fill="#1e3a8a">REVIEWER AGENT</text>
+  <text x="452" y="986" font-size="12" fill="#1e293b">Independent check — connected to ALL knowledge bases AND raw scores.json. Catches illogical</text>
+  <text x="452" y="1002" font-size="12" fill="#1e293b">rationale · claims that contradict the numbers · hallucinated scores</text>
+  <text x="452" y="1020" font-size="12" font-weight="bold" fill="#1e3a8a">Verdict: ACCEPT → compile · REVISE → back to step 4 (max one loop) · REJECT → discard</text>
+
+  <line x1="780" y1="1034" x2="780" y2="1080" stroke="#475569" stroke-width="2" marker-end="url(#arrGray)"/>
+  <g><rect x="632" y="1047" width="296" height="22" rx="11" fill="#fffbeb" stroke="#d97706"/><text x="780" y="1062" text-anchor="middle" font-size="11.5" fill="#92400e">verdicts.json — accepted reports only</text></g>
+
+  <!-- S7 COMPILER -->
+  <rect x="430" y="1082" width="700" height="96" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <circle cx="455" cy="1104" r="13" fill="#16a34a"/><text x="455" y="1109" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">7</text>
+  <text x="476" y="1109" font-size="14.5" font-weight="bold" fill="#14532d">REPORT COMPILER</text>
+  <text x="452" y="1130" font-size="12" fill="#1e293b">Deterministic render: accepted JSON → one human-readable report per X–Y pair:</text>
+  <text x="452" y="1148" font-size="12" font-weight="bold" fill="#14532d">1) economic rationale   2) plain-language quant evidence   3) lead type (perfect / partial /</text>
+  <text x="452" y="1164" font-size="12" font-weight="bold" fill="#14532d">spike / crisis lead)   4) behavior under crises   5) publication-lag note</text>
+
+  <line x1="780" y1="1178" x2="780" y2="1206" stroke="#475569" stroke-width="2" marker-end="url(#arrGray)"/>
+  <g><rect x="618" y="1210" width="324" height="24" rx="12" fill="#0f172a"/><text x="780" y="1226" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">FINAL REPORTS (.md) — one per X–Y pair</text></g>
+
+  <!-- ===================== SIDE CONNECTORS ===================== -->
+  <!-- catalog -> S1 -->
+  <line x1="370" y1="263" x2="424" y2="263" stroke="#16a34a" stroke-width="1.5" marker-end="url(#arrGreen)"/>
+  <!-- extract -> S2 -->
+  <line x1="370" y1="410" x2="424" y2="410" stroke="#16a34a" stroke-width="1.5" marker-end="url(#arrGreen)"/>
+  <!-- quant script -> S3 -->
+  <line x1="370" y1="538" x2="424" y2="538" stroke="#16a34a" stroke-width="1.5" marker-end="url(#arrGreen)"/>
+  <!-- Thailand KB -> S1 -->
+  <line x1="1190" y1="263" x2="1136" y2="263" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrPurple)"/>
+  <!-- Quant KB -> S4 -->
+  <line x1="1190" y1="690" x2="1136" y2="690" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrPurple)"/>
+  <!-- Crisis KB -> S5 -->
+  <line x1="1190" y1="842" x2="1136" y2="842" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrPurple)"/>
+  <!-- KB bus -> S6 -->
+  <path d="M1520,263 L1543,263 L1543,986 L1136,986" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrPurple)"/>
+  <line x1="1520" y1="690" x2="1543" y2="690" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="1520" y1="842" x2="1543" y2="842" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="1350" y="978" font-size="11" fill="#6b21a8" font-style="italic">all KBs → reviewer</text>
+
+  <!-- ===================== FEEDBACK LOOPS ===================== -->
+  <!-- S5 -> S3 rerun -->
+  <path d="M430,866 L402,866 L402,562 L424,562" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrRed)"/>
+  <text x="394" y="726" font-size="11.5" font-weight="bold" fill="#dc2626" transform="rotate(-90 394 726)" text-anchor="middle">go back: rerun quant over crisis sub-timeframes</text>
+
+  <!-- S6 -> S4 revise -->
+  <path d="M1130,1010 L1160,1010 L1160,730 L1136,730" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrRed)"/>
+  <text x="1170" y="884" font-size="11.5" font-weight="bold" fill="#dc2626" transform="rotate(-90 1170 884)" text-anchor="middle">REVISE — resubmit once, else reject</text>
+
+  <!-- ===================== BOTTOM STRIP ===================== -->
+  <rect x="40" y="1258" width="1480" height="58" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="60" y="1281" font-size="12" font-weight="bold" fill="#0f172a">RUNTIME DESIGN:</text>
+  <text x="192" y="1281" font-size="12" fill="#334155">plain Python pipeline + Agent SDK · thin model-adapter layer per step so any provider (Claude ↔ others) can be swapped · candidates processed as a fan-out loop, checkpointed per candidate</text>
+  <text x="60" y="1301" font-size="12" font-weight="bold" fill="#0f172a">COST CONTROL:</text>
+  <text x="192" y="1301" font-size="12" fill="#334155">all intermediate artifacts are token-efficient JSON — prose rendered only at final compile · knowledge bases prompt-cached across calls · quant scripts run locally (free)</text>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "x_code": "PSBFM000019",
+  "x_name": "Value of Total Funds Transfer through BAHTNET (% YoY)",
+  "y_id": "broad-money",
+  "y_code": "BROAD_MONEY_PCT_YOY",
+  "config_hash": "27dd3e369476d13d",
+  "timeframe": {
+    "start": "2006-01-01",
+    "end": "2026-01-01"
+  },
+  "generated": "2026-07-11T03:28:07+00:00",
+  "lead_type": "crisis",
+  "cached": false,
+  "draft_prose": false,
+  "render": {
+    "html": "/Users/BenT/Desktop/Code/SCB 2026/full leading indicator/reports/broad-money/PSBFM000019/report.html",
+    "pdf": "/Users/BenT/Desktop/Code/SCB 2026/full leading indicator/reports/broad-money/PSBFM000019/report.pdf",
+    "engine": "Google Chrome",
+    "error": null
+  }
+}

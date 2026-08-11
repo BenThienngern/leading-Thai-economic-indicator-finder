@@ -1,0 +1,79 @@
+{
+ "config": {
+  "window": 24,
+  "k": 2.0,
+  "min_separation": 3,
+  "min_magnitude": 2.0,
+  "min_length": 2,
+  "rule": "global_mad"
+ },
+ "config_source": "detect_config.json",
+ "n_obs": 244,
+ "episodes": [
+  {
+   "start": "2008-05",
+   "peak": "2008-07",
+   "end": "2008-08",
+   "direction": "down",
+   "magnitude_pp": 9.67,
+   "yoy_path_summary": {
+    "yoy_at_start": -2.94,
+    "yoy_at_peak": -5.54,
+    "yoy_at_end": -1.64,
+    "months": 4
+   }
+  },
+  {
+   "start": "2009-01",
+   "peak": "2009-06",
+   "end": "2009-07",
+   "direction": "up",
+   "magnitude_pp": 9.4,
+   "yoy_path_summary": {
+    "yoy_at_start": 9.76,
+    "yoy_at_peak": 13.53,
+    "yoy_at_end": 12.89,
+    "months": 7
+   }
+  },
+  {
+   "start": "2011-02",
+   "peak": "2011-07",
+   "end": "2012-02",
+   "direction": "up",
+   "magnitude_pp": 8.42,
+   "yoy_path_summary": {
+    "yoy_at_start": 10.87,
+    "yoy_at_peak": 12.55,
+    "yoy_at_end": 10.18,
+    "months": 13
+   }
+  },
+  {
+   "start": "2020-04",
+   "peak": "2020-05",
+   "end": "2021-02",
+   "direction": "up",
+   "magnitude_pp": 10.32,
+   "yoy_path_summary": {
+    "yoy_at_start": 12.66,
+    "yoy_at_peak": 14.45,
+    "yoy_at_end": 11.27,
+    "months": 11
+   }
+  },
+  {
+   "start": "2022-07",
+   "peak": "2022-08",
+   "end": "2023-01",
+   "direction": "down",
+   "magnitude_pp": 6.42,
+   "yoy_path_summary": {
+    "yoy_at_start": -1.89,
+    "yoy_at_peak": -2.29,
+    "yoy_at_end": -1.54,
+    "months": 7
+   }
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "_note": "SINGLE SOURCE OF TRUTH for numeric thresholds, shared with the pipeline's step-4 deterministic gate. Never restate these numbers in prose files. Bands: value meeting 'strong' => strong; else 'moderate' => moderate; else 'weak' => weak; else fail. direction: how to compare. PHILOSOPHY (user, 2026-07-13): mode gates decide pass/fail and are calibrated to 'acceptable sign of a lead' — permissive by design; score bands GRADE evidence strength for the report, they do not gate survival. A candidate passing any mode survives; grades tell the reader how strong it is.",
+ "_source": "leading_indicator_tests.xlsx (user, 2026-07), sheet 'Test Reference'; thresholds column context: 30yr quarterly data",
+ "_revision_record": {
+  "date": "2026-07-13",
+  "by": "user-directed loosening ('pass any feature that shows acceptable sign of being a leading indicator')",
+  "changes": [
+   "modes.global: all-3-required -> 2-of-3",
+   "modes.inflection: recall_min 0.50 -> 0.33; false_signal_max 0.50 -> 0.60",
+   "modes.spike: hit_rate_min 0.60 -> 0.50; false_alarm_max 0.50 -> 0.60",
+   "modes.directional: uplift_min 0.10 -> 0.05",
+   "modes.window: corr_min 0.30 -> 0.25; min_months 24 -> 18",
+   "scores.ccf_peak: weak 0.20 -> 0.15",
+   "scores.rel_rmsfe: weak 0.99 -> 1.00 (ties AR baseline grades weak instead of fail)",
+   "min_events / min_n floors intentionally NOT loosened (evidence-count guardrail stays)"
+  ]
+ },
+ "scores": [
+  {
+   "score_id": "adf",
+   "strong": 0.01,
+   "moderate": 0.05,
+   "weak": 0.1,
+   "unit": "p-value",
+   "direction": "lower_is_better",
+   "proposed": false,
+   "rationale": "User pass: p<0.05 (= moderate). 0.01/0.10 bands proposed from conventional significance grades. [Approved: user delegated band sign-off, 2026-07-10.]"
+  },
+  {
+   "score_id": "integration_order",
+   "strong": null,
+   "moderate": null,
+   "weak": null,
+   "unit": "categorical",
+   "direction": "categorical",
+   "proposed": false,
+   "rationale": "User criterion: both series classified I(0)/I(1)/... Pass/fail precondition, no bands. Mismatched orders route to ARDL/T-Y, not failure."
+  },
+  {
+   "score_id": "ccf_peak",
+   "strong": 0.45,
+   "moderate": 0.3,
+   "weak": 0.15,
+   "unit": "abs(rho) at negative lag, pre-whitened",
+   "direction": "higher_is_better",
+   "proposed": false,
+   "rationale": "User pass: |rho|>=0.30 at k<0 (= moderate). 0.45 proposed (large effect-size convention). Weak loosened 0.20 -> 0.15 per user-directed loosening 2026-07-13. Valid only at k<0."
+  },
+  {
+   "score_id": "irf",
+   "strong": "peak_h>0_bands_exclude_0_for_2plus_horizons",
+   "moderate": "peak_h>0_bands_exclude_0_at_peak",
+   "weak": "correct_sign_bands_include_0",
+   "unit": "categorical",
+   "direction": "categorical",
+   "proposed": false,
+   "rationale": "User pass: peak at h>0, stable sign. Band operationalization proposed (bootstrap CI criteria). [Approved: user delegated band sign-off, 2026-07-10.]"
+  },
+  {
+   "score_id": "wavelet_phase",
+   "strong": "lead_at_bizcycle_freq_in_70pct_of_sample",
+   "moderate": "lead_at_bizcycle_freq_majority_of_sample",
+   "weak": "intermittent_lead",
+   "unit": "categorical",
+   "direction": "categorical",
+   "proposed": false,
+   "rationale": "User pass: lead at business-cycle frequencies, persistent. 70%/majority operationalization proposed. [Approved: user delegated band sign-off, 2026-07-10.]"
+  },
+  {
+   "score_id": "ty_granger",
+   "strong": 0.01,
+   "moderate": 0.05,
+   "weak": 0.1,
+   "unit": "p-value (Wald chi-sq), full sample",
+   "direction": "lower_is_better",
+   "proposed": false,
+   "rationale": "User pass: p<0.05 full sample AND >=70% rolling windows (window share lives in rolling_stability). 0.01/0.10 bands proposed. [Approved: user delegated band sign-off, 2026-07-10.]"
+  },
+  {
+   "score_id": "transfer_entropy",
+   "strong": 0.01,
+   "moderate": 0.05,
+   "weak": 0.1,
+   "unit": "surrogate p-value (TE must be > 0)",
+   "direction": "lower_is_better",
+   "proposed": false,
+   "rationale": "User pass: TE>0, surrogate p<0.05. Bands proposed. Use only when nonlinearity suspected (user note). [Approved: user delegated band sign-off, 2026-07-10.]"
+  },
+  {
+   "score_id": "spectral_granger",
+   "strong": 0.01,
+   "moderate": 0.05,
+   "weak": 0.1,
+   "unit": "Breitung-Candelon p-value at business-cycle band",
+   "direction": "lower_is_better",
+   "proposed": false,
+   "rationale": "User pass: significant at biz-cycle band (taken as p<0.05 = moderate). Bands proposed. [Approved: user delegated band sign-off, 2026-07-10.]"
+  },
+  {
+   "score_id": "johansen",
+   "strong": "r>=1_at_1pct",
+   "moderate": "r>=1_at_5pct",
+   "weak": "trace_within_10pct_of_crit",
+   "unit": "categorical (trace / max-eigenvalue vs critical values)",
+   "direction": "categorical",
+   "proposed": false,
+   "rationale": "User pass: trace>crit => r>=1 (= moderate). Strong/weak grades proposed. [Approved: user delegated band sign-off, 2026-07-10.]"
+  },
+  {
+   "score_id": "vecm_ect",
+   "strong": "correct_sign_p<=0.01_in_Y_equation",
+   "moderate": "correct_sign_p<=0.05",
+   "weak": "correct_sign_not_significant",
+   "unit": "categorical (sign + significance of adjustment coefficient)",
+   "direction": "categorical",
+   "proposed": false,
+   "rationale": "User pass: ECT sign correct, significant. Grade operationalization proposed; 'Y does the adjusting' is what makes X a lead. [Approved: user delegated band sign-off, 2026-07-10.]"
+  },
+  {
+   "score_id": "rel_rmsfe",
+   "strong": 0.9,
+   "moderate": 0.95,
+   "weak": 1.0,
+   "unit": "ratio (X-model RMSFE / AR baseline RMSFE)",
+   "direction": "lower_is_better",
+   "proposed": false,
+   "rationale": "USER-PROVIDED strong<=0.90, moderate(defensible)<=0.95. Weak loosened 0.99 -> 1.00 per user-directed loosening 2026-07-13: on a highly persistent Y, tying the AR baseline while passing an event-based mode is acceptable evidence; grades weak instead of fail."
+  },
+  {
+   "score_id": "clark_west",
+   "strong": 0.01,
+   "moderate": 0.05,
+   "weak": 0.1,
+   "unit": "p-value",
+   "direction": "lower_is_better",
+   "proposed": false,
+   "rationale": "User pass: p<0.05. Bands proposed. Must accompany rel_rmsfe (nested-model correction). [Approved: user delegated band sign-off, 2026-07-10.]"
+  },
+  {
+   "score_id": "pesaran_timmermann",
+   "strong": {
+    "hit_rate": 0.65,
+    "p": 0.01
+   },
+   "moderate": {
+    "hit_rate": 0.6,
+    "p": 0.05
+   },
+   "weak": {
+    "hit_rate": 0.55,
+    "p": 0.1
+   },
+   "unit": "hit-rate share + p-value (both must hold)",
+   "direction": "higher_hit_lower_p",
+   "proposed": false,
+   "rationale": "USER-PROVIDED moderate: hit>=60% & p<0.05. Strong/weak grades proposed. [Approved: user delegated band sign-off, 2026-07-10.]"
+  },
+  {
+   "score_id": "bai_perron",
+   "strong": "zero_breaks",
+   "moderate": "one_break_mapped_to_known_event_and_recovers",
+   "weak": "one_unexplained_break",
+   "unit": "categorical (break count + attribution)",
+   "direction": "categorical",
+   "proposed": false,
+   "rationale": "User pass: 0 breaks or <=1 explainable (= strong/moderate). Weak grade proposed. [Approved: user delegated band sign-off, 2026-07-10.]"
+  },
+  {
+   "score_id": "rolling_stability",
+   "strong": {
+    "granger_windows": 0.8,
+    "beat_baseline_windows": 0.7
+   },
+   "moderate": {
+    "granger_windows": 0.7,
+    "beat_baseline_windows": 0.6
+   },
+   "weak": {
+    "granger_windows": 0.5,
+    "beat_baseline_windows": 0.5
+   },
+   "unit": "share of rolling windows",
+   "direction": "higher_is_better",
+   "proposed": false,
+   "rationale": "USER-PROVIDED moderate: >=70% Granger windows, >=60% beating baseline. Strong/weak grades proposed. Grades global-mode evidence only; partial/spike leads are expected to fail this and pass via their own modes. [Approved: user delegated band sign-off, 2026-07-10.]"
+  },
+  {
+   "score_id": "multiple_testing",
+   "strong": "survives_romano_wolf_at_0.05",
+   "moderate": "survives_bh_fdr_q0.05",
+   "weak": "survives_bh_fdr_q0.10_only",
+   "unit": "categorical (adjusted p-value survival)",
+   "direction": "categorical",
+   "proposed": false,
+   "rationale": "User pass: survives FDR q=0.05 (= moderate). Strong/weak grades proposed. Verdict safeguard applied across the candidate batch, not an X->Y score. [Approved: user delegated band sign-off, 2026-07-10.]"
+  }
+ ],
+ "modes": {
+  "_note": "Lead-mode pass/fail bands. A mode returns pass|fail|insufficient_events. Calibrated to 'acceptable sign of a lead' (user-directed loosening, 2026-07-13) — the survival gate is permissive; evidence STRENGTH is expressed through score grades and ranking, not by failing borderline candidates. min_events floors are deliberately unchanged: with fewer events there is no evidence either way (insufficient_events, reported, never a failure).",
+  "global": {
+   "_pass_rule": "2 of 3: |ccf|>=0.30 at a leading lag; ty_granger p<0.05; out-of-sample RMSFE ratio < 1.0",
+   "proposed": false,
+   "rationale": "Loosened from all-3-required to 2-of-3 (user-directed, 2026-07-13). Global still claims a near-universal lead, so it stays the most demanding mode."
+  },
+  "inflection": {
+   "recall_min": 0.33,
+   "false_signal_max": 0.6,
+   "min_events": 4,
+   "unit": "recall = share of Y turning points anticipated by a prior X turn; false_signal = share of X turns not followed by a Y turn",
+   "proposed": false,
+   "rationale": "Loosened recall 0.50->0.33, false_signal 0.50->0.60 (user-directed, 2026-07-13): anticipating a third of Y's turns with tolerable noise is an acceptable sign of an inflection lead."
+  },
+  "spike": {
+   "hit_rate_min": 0.5,
+   "false_alarm_max": 0.6,
+   "min_events": 4,
+   "unit": "hit_rate over detected episodes; false_alarm = comparable X moves in quiet periods not followed by an episode",
+   "proposed": false,
+   "rationale": "Loosened hit_rate 0.60->0.50, false_alarm 0.50->0.60 (user-directed, 2026-07-13). Direction is pre-registered, so hits are directional, not coin-flips; hit rates at the floor will grade weak and rank low."
+  },
+  "directional": {
+   "uplift_min": 0.05,
+   "min_n": 24,
+   "unit": "uplift = directional accuracy minus Y's own sign-persistence baseline",
+   "proposed": false,
+   "rationale": "Loosened uplift 0.10->0.05 (user-directed, 2026-07-13): +5pts over persistence on a smooth monthly Y is an acceptable sign."
+  },
+  "window": {
+   "corr_min": 0.25,
+   "min_months": 18,
+   "unit": "sustained months with rolling lead-correlation (sign-consistent) at or above corr_min",
+   "proposed": false,
+   "rationale": "Loosened corr 0.30->0.25, months 24->18 (user-directed, 2026-07-13): a year and a half of sustained sign-consistent lead qualifies as a partial lead; the window dates are always named in the report."
+  }
+ },
+ "_signoff_record": {
+  "status": "approved",
+  "by": "user (delegated: 'do whatever you see fit'); revision 2026-07-13 user-directed (see _revision_record)",
+  "date": "2026-07-13",
+  "items": [
+   "adf bands 0.01/0.10",
+   "ccf_peak bands 0.45/0.15",
+   "irf band operationalization",
+   "wavelet_phase 70%/majority operationalization",
+   "ty_granger bands 0.01/0.10",
+   "transfer_entropy bands",
+   "spectral_granger bands",
+   "johansen strong/weak grades",
+   "vecm_ect grade operationalization",
+   "rel_rmsfe weak band 1.00",
+   "clark_west bands",
+   "pesaran_timmermann strong/weak grades",
+   "bai_perron weak grade",
+   "rolling_stability strong/weak grades",
+   "multiple_testing strong/weak grades",
+   "all five mode bands (2026-07-13 loosened values)"
+  ]
+ }
+}

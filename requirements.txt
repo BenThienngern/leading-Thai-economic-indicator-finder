@@ -1,0 +1,16 @@
+# Quantitative pipeline (pipeline.py) dependencies
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+ruptures
+latex2mathml
+
+# UI
+streamlit
+
+# Orchestration / agents (new leadind package)
+anthropic
+python-dotenv
+requests

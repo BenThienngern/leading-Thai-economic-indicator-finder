@@ -1,0 +1,25 @@
+{
+  "x_code": "XTRSV00000W00710",
+  "x_name": "International Reserve Position: weekly Total (Millions of US Dollars)",
+  "y_id": "broad-money",
+  "y_code": "BROAD_MONEY_PCT_YOY",
+  "config_hash": "ce9f9efb90656d36",
+  "timeframe": {
+    "start": "2006-01-01",
+    "end": "2026-01-01"
+  },
+  "generated": "2026-07-13T03:07:36+00:00",
+  "lead_type": "partial lead (windowed)",
+  "exploratory": false,
+  "modes_passed": [
+    "window"
+  ],
+  "cached": false,
+  "draft_prose": false,
+  "render": {
+    "html": "/Users/BenT/Desktop/Code/SCB 2026/full leading indicator/reports/broad-money/XTRSV00000W00710/report.html",
+    "pdf": "/Users/BenT/Desktop/Code/SCB 2026/full leading indicator/reports/broad-money/XTRSV00000W00710/report.pdf",
+    "engine": "Google Chrome",
+    "error": null
+  }
+}

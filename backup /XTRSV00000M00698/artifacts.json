@@ -1,0 +1,63 @@
+{
+  "score": {
+    "score_report": "/Users/BenT/Desktop/Code/SCB 2026/full leading indicator/run/20260711-102155/scores/XTRSV00000M00698_pipeline/score_report.pdf",
+    "calculation_backlog": "/Users/BenT/Desktop/Code/SCB 2026/full leading indicator/run/20260711-102155/scores/XTRSV00000M00698_pipeline/calculation_backlog.pdf",
+    "agent_summary": "/Users/BenT/Desktop/Code/SCB 2026/full leading indicator/run/20260711-102155/scores/XTRSV00000M00698_pipeline/agent_summary.json",
+    "html": {
+      "score_report": "/Users/BenT/Desktop/Code/SCB 2026/full leading indicator/run/20260711-102155/scores/XTRSV00000M00698_pipeline/score_report.html",
+      "calculation_backlog": "/Users/BenT/Desktop/Code/SCB 2026/full leading indicator/run/20260711-102155/scores/XTRSV00000M00698_pipeline/calculation_backlog.html"
+    },
+    "pdf": {
+      "score_report": "/Users/BenT/Desktop/Code/SCB 2026/full leading indicator/run/20260711-102155/scores/XTRSV00000M00698_pipeline/score_report.pdf",
+      "calculation_backlog": "/Users/BenT/Desktop/Code/SCB 2026/full leading indicator/run/20260711-102155/scores/XTRSV00000M00698_pipeline/calculation_backlog.pdf"
+    }
+  },
+  "event_study": {
+    "available": true,
+    "x_code": "XTRSV00000M00698",
+    "expected_sign": 1,
+    "lead_months": 3,
+    "n_episodes": 2,
+    "n_evaluable": 2,
+    "n_hits": 2,
+    "hit_rate": 1.0,
+    "results": [
+      {
+        "episode_start": "2010-10",
+        "case": "crisis_spike",
+        "linked_crises": [
+          "floods_depositshift_2011"
+        ],
+        "evaluable": true,
+        "pre_window": [
+          "2010-07",
+          "2010-09"
+        ],
+        "x_net_change": 11710.58,
+        "expected_move_sign": 1,
+        "observed_move_sign": 1,
+        "hit": true
+      },
+      {
+        "episode_start": "2020-05",
+        "case": "crisis_spike",
+        "linked_crises": [
+          "covid_2020"
+        ],
+        "evaluable": true,
+        "pre_window": [
+          "2020-02",
+          "2020-04"
+        ],
+        "x_net_change": 6252.86,
+        "expected_move_sign": 1,
+        "observed_move_sign": 1,
+        "hit": true
+      }
+    ]
+  },
+  "charts": {
+    "overlay": "/Users/BenT/Desktop/Code/SCB 2026/full leading indicator/reports/broad-money/XTRSV00000M00698/overlay.png",
+    "highlight": "/Users/BenT/Desktop/Code/SCB 2026/full leading indicator/reports/broad-money/XTRSV00000M00698/highlight.png"
+  }
+}

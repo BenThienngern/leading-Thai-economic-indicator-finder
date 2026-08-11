@@ -1,0 +1,5048 @@
+{
+ "n_source_series": 30368,
+ "n_families": 250,
+ "method": "normalized category -> keyword theme; tables <8 series pooled per theme",
+ "families": [
+  {
+   "family_id": "F001",
+   "theme": "agriculture",
+   "label": "farm prices in the northern region",
+   "n_series": 23,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 23
+   },
+   "example_codes": [
+    "RGNRFPIM00008",
+    "RGNRFPIM00009",
+    "RGNRFPIM00010",
+    "RGNRFPIM00011",
+    "RGNRFPIM00012"
+   ],
+   "member_tables": [
+    "farm prices in the northern region"
+   ]
+  },
+  {
+   "family_id": "F002",
+   "theme": "agriculture",
+   "label": "wholesale price of certain commodities in bangkok metropolis",
+   "n_series": 13,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 13
+   },
+   "example_codes": [
+    "RLPRICECOMM00025",
+    "RLPRICECOMM00026",
+    "RLPRICECOMM00027",
+    "RLPRICECOMM00028",
+    "RLPRICECOMM00029"
+   ],
+   "member_tables": [
+    "wholesale price of certain commodities in bangkok metropolis"
+   ]
+  },
+  {
+   "family_id": "F003",
+   "theme": "agriculture",
+   "label": "agriculture: assorted small tables",
+   "n_series": 12,
+   "n_tables_merged": 2,
+   "frequencies": {
+    "Monthly": 12
+   },
+   "example_codes": [
+    "RGSRFPIM00008",
+    "RGSRFPIM00009",
+    "RGSRFPIM00010",
+    "RGSRFPIM00011",
+    "RGSRFPIM00012"
+   ],
+   "member_tables": [
+    "agricultural statistics of the southern region",
+    "farm prices in the southern region"
+   ]
+  },
+  {
+   "family_id": "F004",
+   "theme": "agriculture",
+   "label": "price of certain manufactured goods",
+   "n_series": 12,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 12
+   },
+   "example_codes": [
+    "RLPRICEINDM00038",
+    "RLPRICEINDM00039",
+    "RLPRICEINDM00040",
+    "RLPRICEINDM00041",
+    "RLPRICEINDM00042"
+   ],
+   "member_tables": [
+    "price of certain manufactured goods"
+   ]
+  },
+  {
+   "family_id": "F005",
+   "theme": "agriculture",
+   "label": "farm prices in the northeastern region",
+   "n_series": 8,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 8
+   },
+   "example_codes": [
+    "RGNEFPIM00009",
+    "RGNEFPIM00010",
+    "RGNEFPIM00011",
+    "RGNEFPIM00012",
+    "RGNEFPIM00013"
+   ],
+   "member_tables": [
+    "farm prices in the northeastern region"
+   ]
+  },
+  {
+   "family_id": "F006",
+   "theme": "balance_of_payments",
+   "label": "balance of payments",
+   "n_series": 496,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 496
+   },
+   "example_codes": [
+    "XTBOP0CA00Q01904",
+    "XTBOP0CA00Q02152",
+    "XTBOP0CFA0Q01965",
+    "XTBOP0CFA0Q02213",
+    "XTBOP0CT00Q01966"
+   ],
+   "member_tables": [
+    "balance of payments"
+   ]
+  },
+  {
+   "family_id": "F007",
+   "theme": "balance_of_payments",
+   "label": "financial account",
+   "n_series": 116,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 116
+   },
+   "example_codes": [
+    "XTBOP0FA00Q01881",
+    "XTBOP0FA00Q01882",
+    "XTBOP0FA00Q01883",
+    "XTBOP0FA00Q01885",
+    "XTBOP0FA00Q01886"
+   ],
+   "member_tables": [
+    "financial account"
+   ]
+  },
+  {
+   "family_id": "F008",
+   "theme": "balance_of_payments",
+   "label": "balance of payments (summary)",
+   "n_series": 47,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 47
+   },
+   "example_codes": [
+    "XTBOP0CA00M01878",
+    "XTBOP0CA00M01893",
+    "XTBOP0CT00M01879",
+    "XTBOP0CT00M01894",
+    "XTBOP0ERR0M01887"
+   ],
+   "member_tables": [
+    "balance of payments (summary)"
+   ]
+  },
+  {
+   "family_id": "F009",
+   "theme": "balance_of_payments",
+   "label": "balance_of_payments: assorted small tables",
+   "n_series": 2,
+   "n_tables_merged": 2,
+   "frequencies": {
+    "Daily": 1,
+    "unknown": 1
+   },
+   "example_codes": [
+    "FMCAD00001",
+    "FMCAFN00002"
+   ],
+   "member_tables": [
+    "financial institutions average current account balances",
+    "financial institutions daily current account balances"
+   ]
+  },
+  {
+   "family_id": "F010",
+   "theme": "bank_credit",
+   "label": "commercial banks deposits and loans classified by provinces",
+   "n_series": 2100,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 2100
+   },
+   "example_codes": [
+    "FICBDLPBSMM00303",
+    "FICBDLPBSMM00304",
+    "FICBDLPBSMM00305",
+    "FICBDLPBSMM00306",
+    "FICBDLPBSMM00307"
+   ],
+   "member_tables": [
+    "commercial banks deposits and loans classified by provinces"
+   ]
+  },
+  {
+   "family_id": "F011",
+   "theme": "bank_credit",
+   "label": "commercial banks credits in thailand classified by businesses and provinces",
+   "n_series": 1959,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 975,
+    "Monthly": 984
+   },
+   "example_codes": [
+    "FICBDLPLSBQ02556",
+    "FICBDLPLSBQ02557",
+    "FICBDLPLSBQ02558",
+    "FICBDLPLSBQ02559",
+    "FICBDLPLSBQ02560"
+   ],
+   "member_tables": [
+    "commercial banks credits in thailand classified by businesses and provinces"
+   ]
+  },
+  {
+   "family_id": "F012",
+   "theme": "bank_credit",
+   "label": "commercial bank credits classified by type of business",
+   "n_series": 427,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 294,
+    "Quarterly": 133
+   },
+   "example_codes": [
+    "FICBDLPM00134",
+    "FICBDLPM00135",
+    "FICBDLPM00136",
+    "FICBDLPM00137",
+    "FICBDLPM00138"
+   ],
+   "member_tables": [
+    "commercial bank credits classified by type of business"
+   ]
+  },
+  {
+   "family_id": "F013",
+   "theme": "bank_credit",
+   "label": "all commercial banks total credits and smes credits classified by types of business",
+   "n_series": 240,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 180,
+    "Quarterly": 60
+   },
+   "example_codes": [
+    "FICBARSM03599",
+    "FICBARSM03600",
+    "FICBARSM03601",
+    "FICBARSM03602",
+    "FICBARSM03603"
+   ],
+   "member_tables": [
+    "all commercial banks total credits and smes credits classified by types of business"
+   ]
+  },
+  {
+   "family_id": "F014",
+   "theme": "bank_credit",
+   "label": "commercial banks registered in thailands credits classified by types of debtors and credits",
+   "n_series": 114,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 114
+   },
+   "example_codes": [
+    "FICBARSM01577",
+    "FICBARSM01578",
+    "FICBARSM01579",
+    "FICBARSM01580",
+    "FICBARSM01581"
+   ],
+   "member_tables": [
+    "commercial banks registered in thailands credits classified by types of debtors and credits"
+   ]
+  },
+  {
+   "family_id": "F015",
+   "theme": "bank_credit",
+   "label": "gross npls and net npls outstanding, loans to related parties, fine and summary statement of liabilities and assets classified by financial institution group",
+   "n_series": 80,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 80
+   },
+   "example_codes": [
+    "FINPM00001",
+    "FINPM00002",
+    "FINPM00003",
+    "FINPM00004",
+    "FINPM00005"
+   ],
+   "member_tables": [
+    "gross npls and net npls outstanding, loans to related parties, fine and summary statement of liabilities and assets classified by financial institution group"
+   ]
+  },
+  {
+   "family_id": "F016",
+   "theme": "bank_credit",
+   "label": "change of gross npls increasing and gross npls decreasing classified by business sector",
+   "n_series": 77,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 77
+   },
+   "example_codes": [
+    "FINPQ00185",
+    "FINPQ00186",
+    "FINPQ00187",
+    "FINPQ00188",
+    "FINPQ00189"
+   ],
+   "member_tables": [
+    "change of gross npls increasing and gross npls decreasing classified by business sector"
+   ]
+  },
+  {
+   "family_id": "F017",
+   "theme": "bank_credit",
+   "label": "foreign bank branches credits classified by types of debtors and credits",
+   "n_series": 74,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 74
+   },
+   "example_codes": [
+    "FICBARSM01731",
+    "FICBARSM01732",
+    "FICBARSM01733",
+    "FICBARSM01734",
+    "FICBARSM01735"
+   ],
+   "member_tables": [
+    "foreign bank branches credits classified by types of debtors and credits"
+   ]
+  },
+  {
+   "family_id": "F018",
+   "theme": "bank_credit",
+   "label": "all commercial banks credit classified by asset classification type and types of business",
+   "n_series": 64,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 64
+   },
+   "example_codes": [
+    "FINPTCSQ00252",
+    "FINPTCSQ00253",
+    "FINPTCSQ00254",
+    "FINPTCSQ00255",
+    "FINPTCSQ00256"
+   ],
+   "member_tables": [
+    "all commercial banks credit classified by asset classification type and types of business"
+   ]
+  },
+  {
+   "family_id": "F019",
+   "theme": "bank_credit",
+   "label": "commercial banks registered in thailands total credits and smes credits classified by types of businesses",
+   "n_series": 57,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 57
+   },
+   "example_codes": [
+    "FICBARSQ02221",
+    "FICBARSQ02222",
+    "FICBARSQ02223",
+    "FICBARSQ02224",
+    "FICBARSQ02225"
+   ],
+   "member_tables": [
+    "commercial banks registered in thailands total credits and smes credits classified by types of businesses"
+   ]
+  },
+  {
+   "family_id": "F020",
+   "theme": "bank_credit",
+   "label": "foreign bank branches total credits and smes credits classified by types of businesses",
+   "n_series": 57,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 57
+   },
+   "example_codes": [
+    "FICBARSQ02277",
+    "FICBARSQ02278",
+    "FICBARSQ02279",
+    "FICBARSQ02280",
+    "FICBARSQ02281"
+   ],
+   "member_tables": [
+    "foreign bank branches total credits and smes credits classified by types of businesses"
+   ]
+  },
+  {
+   "family_id": "F021",
+   "theme": "bank_credit",
+   "label": "loans to household",
+   "n_series": 47,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 47
+   },
+   "example_codes": [
+    "ECMFFI00LTHHQ000893",
+    "ECMFFI00LTHHQ000894",
+    "ECMFFI00LTHHQ000895",
+    "ECMFFI00LTHHQ000898",
+    "ECMFFI00LTHHQ000899"
+   ],
+   "member_tables": [
+    "loans to household"
+   ]
+  },
+  {
+   "family_id": "F022",
+   "theme": "bank_credit",
+   "label": "change of gross npls increasing classified by business sector",
+   "n_series": 44,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 44
+   },
+   "example_codes": [
+    "FINPQ00141",
+    "FINPQ00142",
+    "FINPQ00143",
+    "FINPQ00144",
+    "FINPQ00145"
+   ],
+   "member_tables": [
+    "change of gross npls increasing classified by business sector"
+   ]
+  },
+  {
+   "family_id": "F023",
+   "theme": "bank_credit",
+   "label": "all commercial banks credits classified by types of debtors and credits",
+   "n_series": 40,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 40
+   },
+   "example_codes": [
+    "FICBARSM01691",
+    "FICBARSM01692",
+    "FICBARSM01693",
+    "FICBARSM01694",
+    "FICBARSM01695"
+   ],
+   "member_tables": [
+    "all commercial banks credits classified by types of debtors and credits"
+   ]
+  },
+  {
+   "family_id": "F024",
+   "theme": "bank_credit",
+   "label": "gross npls outstanding classified by business sector",
+   "n_series": 34,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 34
+   },
+   "example_codes": [
+    "FINPQ00081",
+    "FINPQ00082",
+    "FINPQ00083",
+    "FINPQ00084",
+    "FINPQ00085"
+   ],
+   "member_tables": [
+    "gross npls outstanding classified by business sector"
+   ]
+  },
+  {
+   "family_id": "F025",
+   "theme": "bank_credit",
+   "label": "loans to household classified by purpose",
+   "n_series": 26,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 26
+   },
+   "example_codes": [
+    "ECMFFI00LTHHQ000940",
+    "ECMFFI00LTHHQ000941",
+    "ECMFFI00LTHHQ000942",
+    "ECMFFI00LTHHQ000943",
+    "ECMFFI00LTHHQ000944"
+   ],
+   "member_tables": [
+    "loans to household classified by purpose"
+   ]
+  },
+  {
+   "family_id": "F026",
+   "theme": "bank_credit",
+   "label": "change of gross npls increasing in fi system classified by financial institution group",
+   "n_series": 13,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 13
+   },
+   "example_codes": [
+    "FINPQ00115",
+    "FINPQ00116",
+    "FINPQ00117",
+    "FINPQ00118",
+    "FINPQ00119"
+   ],
+   "member_tables": [
+    "change of gross npls increasing in fi system classified by financial institution group"
+   ]
+  },
+  {
+   "family_id": "F027",
+   "theme": "bank_credit",
+   "label": "change of gross npls increasing and gross npls decreasing in fi system",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 10
+   },
+   "example_codes": [
+    "FINPQ00128",
+    "FINPQ00129",
+    "FINPQ00130",
+    "FINPQ00131",
+    "FINPQ00132"
+   ],
+   "member_tables": [
+    "change of gross npls increasing and gross npls decreasing in fi system"
+   ]
+  },
+  {
+   "family_id": "F028",
+   "theme": "bank_credit",
+   "label": "bank_credit: assorted small tables",
+   "n_series": 3,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 3
+   },
+   "example_codes": [
+    "FINPQ00138",
+    "FINPQ00139",
+    "FINPQ00140"
+   ],
+   "member_tables": [
+    "change of gross npls decreasing in fi system classified by financial institution group"
+   ]
+  },
+  {
+   "family_id": "F029",
+   "theme": "bank_deposits_loans",
+   "label": "commercial banks registered in thailands deposits classified by sizes and maturity",
+   "n_series": 208,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 208
+   },
+   "example_codes": [
+    "FICBARSM01805",
+    "FICBARSM01806",
+    "FICBARSM01807",
+    "FICBARSM01808",
+    "FICBARSM01809"
+   ],
+   "member_tables": [
+    "commercial banks registered in thailands deposits classified by sizes and maturity"
+   ]
+  },
+  {
+   "family_id": "F030",
+   "theme": "bank_deposits_loans",
+   "label": "foreign bank branches deposits classified by sizes and maturity",
+   "n_series": 208,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 208
+   },
+   "example_codes": [
+    "FICBARSM02013",
+    "FICBARSM02014",
+    "FICBARSM02015",
+    "FICBARSM02016",
+    "FICBARSM02017"
+   ],
+   "member_tables": [
+    "foreign bank branches deposits classified by sizes and maturity"
+   ]
+  },
+  {
+   "family_id": "F031",
+   "theme": "bank_deposits_loans",
+   "label": "commercial banks registered in thailands deposits classified by types of depositors and accounts",
+   "n_series": 91,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 91
+   },
+   "example_codes": [
+    "FICBARSM01395",
+    "FICBARSM01396",
+    "FICBARSM01397",
+    "FICBARSM01398",
+    "FICBARSM01399"
+   ],
+   "member_tables": [
+    "commercial banks registered in thailands deposits classified by types of depositors and accounts"
+   ]
+  },
+  {
+   "family_id": "F032",
+   "theme": "bank_deposits_loans",
+   "label": "foreign bank branches deposits classified by types of depositors and accounts",
+   "n_series": 91,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 91
+   },
+   "example_codes": [
+    "FICBARSM01486",
+    "FICBARSM01487",
+    "FICBARSM01488",
+    "FICBARSM01489",
+    "FICBARSM01490"
+   ],
+   "member_tables": [
+    "foreign bank branches deposits classified by types of depositors and accounts"
+   ]
+  },
+  {
+   "family_id": "F033",
+   "theme": "bank_deposits_loans",
+   "label": "number of accounts and outstanding balance of foreign currency deposit accounts for thai residence classified by currency",
+   "n_series": 14,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 14
+   },
+   "example_codes": [
+    "FMFCDCDM000001",
+    "FMFCDCDM000002",
+    "FMFCDCDM000003",
+    "FMFCDCDM000004",
+    "FMFCDCDM000005"
+   ],
+   "member_tables": [
+    "number of accounts and outstanding balance of foreign currency deposit accounts for thai residence classified by currency"
+   ]
+  },
+  {
+   "family_id": "F034",
+   "theme": "bank_deposits_loans",
+   "label": "number of accounts and outstanding balance of foreign currency deposit accounts for thai residence classified by types of accounts",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 10
+   },
+   "example_codes": [
+    "FMFCDCDM000015",
+    "FMFCDCDM000016",
+    "FMFCDCDM000017",
+    "FMFCDCDM000018",
+    "FMFCDCDM000019"
+   ],
+   "member_tables": [
+    "number of accounts and outstanding balance of foreign currency deposit accounts for thai residence classified by types of accounts"
+   ]
+  },
+  {
+   "family_id": "F035",
+   "theme": "bank_deposits_loans",
+   "label": "number of accounts and outstanding balance of foreign currency deposit accounts for thai residence classified by types of depositors",
+   "n_series": 8,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 8
+   },
+   "example_codes": [
+    "FMFCDCDM000025",
+    "FMFCDCDM000026",
+    "FMFCDCDM000027",
+    "FMFCDCDM000028",
+    "FMFCDCDM000029"
+   ],
+   "member_tables": [
+    "number of accounts and outstanding balance of foreign currency deposit accounts for thai residence classified by types of depositors"
+   ]
+  },
+  {
+   "family_id": "F036",
+   "theme": "banking_system",
+   "label": "average of ratio of thai commercial banks (peer group)",
+   "n_series": 285,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 285
+   },
+   "example_codes": [
+    "FIPGRTQ00577",
+    "FIPGRTQ00578",
+    "FIPGRTQ00579",
+    "FIPGRTQ00580",
+    "FIPGRTQ00581"
+   ],
+   "member_tables": [
+    "average of ratio of thai commercial banks (peer group)"
+   ]
+  },
+  {
+   "family_id": "F037",
+   "theme": "banking_system",
+   "label": "average of profit and loss of thai commercial banks (peer group)",
+   "n_series": 259,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 259
+   },
+   "example_codes": [
+    "FIPGRTQ00405",
+    "FIPGRTQ00406",
+    "FIPGRTQ00407",
+    "FIPGRTQ00408",
+    "FIPGRTQ00409"
+   ],
+   "member_tables": [
+    "average of profit and loss of thai commercial banks (peer group)"
+   ]
+  },
+  {
+   "family_id": "F038",
+   "theme": "banking_system",
+   "label": "average of ratio of full branch (peer group)",
+   "n_series": 200,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 200
+   },
+   "example_codes": [
+    "FIPGRFQ00237",
+    "FIPGRFQ00238",
+    "FIPGRFQ00239",
+    "FIPGRFQ00240",
+    "FIPGRFQ00241"
+   ],
+   "member_tables": [
+    "average of ratio of full branch (peer group)"
+   ]
+  },
+  {
+   "family_id": "F039",
+   "theme": "banking_system",
+   "label": "average of profit and loss of full branch (peer group)",
+   "n_series": 189,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 189
+   },
+   "example_codes": [
+    "FIPGRFQ00061",
+    "FIPGRFQ00062",
+    "FIPGRFQ00063",
+    "FIPGRFQ00064",
+    "FIPGRFQ00065"
+   ],
+   "member_tables": [
+    "average of profit and loss of full branch (peer group)"
+   ]
+  },
+  {
+   "family_id": "F040",
+   "theme": "banking_system",
+   "label": "average of others data of thai commercial banks (peer group)",
+   "n_series": 180,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 180
+   },
+   "example_codes": [
+    "FIPGRTQ00501",
+    "FIPGRTQ00502",
+    "FIPGRTQ00503",
+    "FIPGRTQ00504",
+    "FIPGRTQ00505"
+   ],
+   "member_tables": [
+    "average of others data of thai commercial banks (peer group)"
+   ]
+  },
+  {
+   "family_id": "F041",
+   "theme": "banking_system",
+   "label": "average of assets and liabilities of thai commercial banks (peer group)",
+   "n_series": 176,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 176
+   },
+   "example_codes": [
+    "FIPGRTQ00341",
+    "FIPGRTQ00342",
+    "FIPGRTQ00343",
+    "FIPGRTQ00344",
+    "FIPGRTQ00345"
+   ],
+   "member_tables": [
+    "average of assets and liabilities of thai commercial banks (peer group)"
+   ]
+  },
+  {
+   "family_id": "F042",
+   "theme": "banking_system",
+   "label": "average of others data of full branch (peer group)",
+   "n_series": 152,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 152
+   },
+   "example_codes": [
+    "FIPGRFQ00157",
+    "FIPGRFQ00158",
+    "FIPGRFQ00159",
+    "FIPGRFQ00160",
+    "FIPGRFQ00161"
+   ],
+   "member_tables": [
+    "average of others data of full branch (peer group)"
+   ]
+  },
+  {
+   "family_id": "F043",
+   "theme": "banking_system",
+   "label": "commercial banks registered in thailands assets and liabilities",
+   "n_series": 127,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 127
+   },
+   "example_codes": [
+    "FICBBLSM00153",
+    "FICBBLSM00154",
+    "FICBBLSM00155",
+    "FICBBLSM00156",
+    "FICBBLSM00157"
+   ],
+   "member_tables": [
+    "commercial banks registered in thailands assets and liabilities"
+   ]
+  },
+  {
+   "family_id": "F044",
+   "theme": "banking_system",
+   "label": "average of assets and liabilities of full branch (peer group)",
+   "n_series": 124,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "unknown": 64,
+    "Quarterly": 60
+   },
+   "example_codes": [
+    "FIPGRF01013",
+    "FIPGRF01014",
+    "FIPGRF01015",
+    "FIPGRF01016",
+    "FIPGRF01017"
+   ],
+   "member_tables": [
+    "average of assets and liabilities of full branch (peer group)"
+   ]
+  },
+  {
+   "family_id": "F045",
+   "theme": "banking_system",
+   "label": "foreign bank branches assets and liabilities",
+   "n_series": 112,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 112
+   },
+   "example_codes": [
+    "FICBBLSM00224",
+    "FICBBLSM00225",
+    "FICBBLSM00226",
+    "FICBBLSM00227",
+    "FICBBLSM00228"
+   ],
+   "member_tables": [
+    "foreign bank branches assets and liabilities"
+   ]
+  },
+  {
+   "family_id": "F046",
+   "theme": "banking_system",
+   "label": "commercial banks registered in thailands income and expense",
+   "n_series": 90,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 90
+   },
+   "example_codes": [
+    "FICBPNLQ02358",
+    "FICBPNLQ02359",
+    "FICBPNLQ02360",
+    "FICBPNLQ02361",
+    "FICBPNLQ02362"
+   ],
+   "member_tables": [
+    "commercial banks registered in thailands income and expense"
+   ]
+  },
+  {
+   "family_id": "F047",
+   "theme": "banking_system",
+   "label": "foreign bank branches income and expense",
+   "n_series": 90,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 90
+   },
+   "example_codes": [
+    "FICBPNLQ02402",
+    "FICBPNLQ02403",
+    "FICBPNLQ02404",
+    "FICBPNLQ02405",
+    "FICBPNLQ02406"
+   ],
+   "member_tables": [
+    "foreign bank branches income and expense"
+   ]
+  },
+  {
+   "family_id": "F048",
+   "theme": "banking_system",
+   "label": "financial soundness indicators",
+   "n_series": 56,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 56
+   },
+   "example_codes": [
+    "ECFSDICBADDTQ000045",
+    "ECFSDICBADDTQ000046",
+    "ECFSDICBADDTQ000047",
+    "ECFSDICBADDTQ000048",
+    "ECFSDICBADDTQ000049"
+   ],
+   "member_tables": [
+    "financial soundness indicators"
+   ]
+  },
+  {
+   "family_id": "F049",
+   "theme": "banking_system",
+   "label": "asset management companies assets and liabilities",
+   "n_series": 43,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 43
+   },
+   "example_codes": [
+    "FIAMCM00001",
+    "FIAMCM00002",
+    "FIAMCM00003",
+    "FIAMCM00004",
+    "FIAMCM00005"
+   ],
+   "member_tables": [
+    "asset management companies assets and liabilities"
+   ]
+  },
+  {
+   "family_id": "F050",
+   "theme": "banking_system",
+   "label": "asset management companies income and expense",
+   "n_series": 38,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 38
+   },
+   "example_codes": [
+    "FIAMCQ00044",
+    "FIAMCQ00045",
+    "FIAMCQ00046",
+    "FIAMCQ00047",
+    "FIAMCQ00048"
+   ],
+   "member_tables": [
+    "asset management companies income and expense"
+   ]
+  },
+  {
+   "family_id": "F051",
+   "theme": "banking_system",
+   "label": "main assets and liabilities of commercial banks",
+   "n_series": 32,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 32
+   },
+   "example_codes": [
+    "MFCBS0ASSTM00829",
+    "MFCBS0ASSTM00830",
+    "MFCBS0ASSTM00831",
+    "MFCBS0ASSTM00832",
+    "MFCBS0ASSTM00833"
+   ],
+   "member_tables": [
+    "main assets and liabilities of commercial banks"
+   ]
+  },
+  {
+   "family_id": "F052",
+   "theme": "banking_system",
+   "label": "commercial banks purchases and sales of foreign exchange with resident and non- resident customers",
+   "n_series": 27,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 27
+   },
+   "example_codes": [
+    "FMFTBKFXBKBGQ00020",
+    "FMFTBKFXBKBOQ00021",
+    "FMFTBKFXBKBQ00019",
+    "FMFTBKFXBKBSGQ00026",
+    "FMFTBKFXBKBSOQ00027"
+   ],
+   "member_tables": [
+    "commercial banks purchases and sales of foreign exchange with resident and non- resident customers"
+   ]
+  },
+  {
+   "family_id": "F053",
+   "theme": "banking_system",
+   "label": "commercial banks purchases and sales of foreign exchange",
+   "n_series": 24,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 24
+   },
+   "example_codes": [
+    "FMMFBANKBFXCNM00026",
+    "FMMFBANKBFXEUM00021",
+    "FMMFBANKBFXFCBM00030",
+    "FMMFBANKBFXGBM00022",
+    "FMMFBANKBFXHKM00024"
+   ],
+   "member_tables": [
+    "commercial banks purchases and sales of foreign exchange"
+   ]
+  },
+  {
+   "family_id": "F054",
+   "theme": "banking_system",
+   "label": "loan outstanding of commercial banks classified by asset classification type",
+   "n_series": 20,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 20
+   },
+   "example_codes": [
+    "FINPTCSQ00316",
+    "FINPTCSQ00317",
+    "FINPTCSQ00318",
+    "FINPTCSQ00319",
+    "FINPTCSQ00320"
+   ],
+   "member_tables": [
+    "loan outstanding of commercial banks classified by asset classification type"
+   ]
+  },
+  {
+   "family_id": "F055",
+   "theme": "banking_system",
+   "label": "foreign exchange position of commercial banks",
+   "n_series": 18,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 18
+   },
+   "example_codes": [
+    "FMMFFXPOBILLINM00002",
+    "FMMFFXPOBILLOTM00003",
+    "FMMFFXPOBORRM00010",
+    "FMMFFXPODEPOM00008",
+    "FMMFFXPOFWDBUYM00015"
+   ],
+   "member_tables": [
+    "foreign exchange position of commercial banks"
+   ]
+  },
+  {
+   "family_id": "F056",
+   "theme": "banking_system",
+   "label": "commercial banks loans, deposits and l/d ratio",
+   "n_series": 17,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 17
+   },
+   "example_codes": [
+    "FICBARSM00286",
+    "FICBARSM00287",
+    "FICBARSM00288",
+    "FICBARSM00289",
+    "FICBARSM00290"
+   ],
+   "member_tables": [
+    "commercial banks loans, deposits and l/d ratio"
+   ]
+  },
+  {
+   "family_id": "F057",
+   "theme": "banking_system",
+   "label": "all commercial banks contingent liabilities",
+   "n_series": 16,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 16
+   },
+   "example_codes": [
+    "FICBCOSQ02476",
+    "FICBCOSQ02477",
+    "FICBCOSQ02478",
+    "FICBCOSQ02479",
+    "FICBCOSQ02480"
+   ],
+   "member_tables": [
+    "all commercial banks contingent liabilities"
+   ]
+  },
+  {
+   "family_id": "F058",
+   "theme": "banking_system",
+   "label": "commercial banks registered in thailands contingent liabilities",
+   "n_series": 16,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 16
+   },
+   "example_codes": [
+    "FICBCOSQ02446",
+    "FICBCOSQ02447",
+    "FICBCOSQ02448",
+    "FICBCOSQ02449",
+    "FICBCOSQ02450"
+   ],
+   "member_tables": [
+    "commercial banks registered in thailands contingent liabilities"
+   ]
+  },
+  {
+   "family_id": "F059",
+   "theme": "banking_system",
+   "label": "foreign bank branches contingent liabilities",
+   "n_series": 16,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 16
+   },
+   "example_codes": [
+    "FICBCOSQ02461",
+    "FICBCOSQ02462",
+    "FICBCOSQ02463",
+    "FICBCOSQ02464",
+    "FICBCOSQ02465"
+   ],
+   "member_tables": [
+    "foreign bank branches contingent liabilities"
+   ]
+  },
+  {
+   "family_id": "F060",
+   "theme": "banking_system",
+   "label": "all commercial banks borrowings",
+   "n_series": 15,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 15
+   },
+   "example_codes": [
+    "FICBARSM02333",
+    "FICBARSM02334",
+    "FICBARSM02335",
+    "FICBARSM02336",
+    "FICBARSM02337"
+   ],
+   "member_tables": [
+    "all commercial banks borrowings"
+   ]
+  },
+  {
+   "family_id": "F061",
+   "theme": "banking_system",
+   "label": "commercial bank deposits outstandings and withdrawal",
+   "n_series": 12,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 12
+   },
+   "example_codes": [
+    "FICBARSM00143",
+    "FICBARSM00144",
+    "FICBARSM00145",
+    "FICBARSM00146",
+    "FICBARSM00147"
+   ],
+   "member_tables": [
+    "commercial bank deposits outstandings and withdrawal"
+   ]
+  },
+  {
+   "family_id": "F062",
+   "theme": "banking_system",
+   "label": "capital funds",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 10
+   },
+   "example_codes": [
+    "FICBCAPM02348",
+    "FICBCAPM02349",
+    "FICBCAPM02350",
+    "FICBCAPM02351",
+    "FICBCAPM02352"
+   ],
+   "member_tables": [
+    "capital funds"
+   ]
+  },
+  {
+   "family_id": "F063",
+   "theme": "banking_system",
+   "label": "housing loans for personal consumption extended by financial institutions",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 10
+   },
+   "example_codes": [
+    "ECMFFI00Q000892",
+    "ECMFFI00Q000893",
+    "ECMFFI00Q000894",
+    "ECMFFI00Q000895",
+    "ECMFFI00Q000896"
+   ],
+   "member_tables": [
+    "housing loans for personal consumption extended by financial institutions"
+   ]
+  },
+  {
+   "family_id": "F064",
+   "theme": "banking_system",
+   "label": "liquidity coverage ratio: lcr",
+   "n_series": 9,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 9
+   },
+   "example_codes": [
+    "FICBLCRM00134",
+    "FICBLCRM00135",
+    "FICBLCRM00136",
+    "FICBLCRM00137",
+    "FICBLCRM00138"
+   ],
+   "member_tables": [
+    "liquidity coverage ratio: lcr"
+   ]
+  },
+  {
+   "family_id": "F065",
+   "theme": "banking_system",
+   "label": "house price index (commercial bank mortgage loan)",
+   "n_series": 8,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 8
+   },
+   "example_codes": [
+    "EIRPPIQ00081",
+    "EIRPPIQ00082",
+    "EIRPPIQ00083",
+    "EIRPPIQ00084",
+    "EIRPPIQ00085"
+   ],
+   "member_tables": [
+    "house price index (commercial bank mortgage loan)"
+   ]
+  },
+  {
+   "family_id": "F066",
+   "theme": "banking_system",
+   "label": "banking_system: assorted small tables",
+   "n_series": 2,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 2
+   },
+   "example_codes": [
+    "FMFTBKFXTDAVM00029",
+    "FMFTBKFXTDTOTM00028"
+   ],
+   "member_tables": [
+    "foreign exchange turnover of commercial banks"
+   ]
+  },
+  {
+   "family_id": "F067",
+   "theme": "bot_balance_sheet",
+   "label": "central bank sectoral balance sheet",
+   "n_series": 139,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 139
+   },
+   "example_codes": [
+    "MFBOT0ASSTM00166",
+    "MFBOT0ASSTM00167",
+    "MFBOT0ASSTM00168",
+    "MFBOT0ASSTM00169",
+    "MFBOT0ASSTM00170"
+   ],
+   "member_tables": [
+    "central bank sectoral balance sheet"
+   ]
+  },
+  {
+   "family_id": "F068",
+   "theme": "consumer_credit",
+   "label": "credit card data classified by types of cards",
+   "n_series": 130,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 130
+   },
+   "example_codes": [
+    "FICBSUPCCSM02480",
+    "FICBSUPCCSM02481",
+    "FICBSUPCCSM02482",
+    "FICBSUPCCSM02483",
+    "FICBSUPCCSM02484"
+   ],
+   "member_tables": [
+    "credit card data classified by types of cards"
+   ]
+  },
+  {
+   "family_id": "F069",
+   "theme": "consumer_credit",
+   "label": "personal loan and nano finance under supervision",
+   "n_series": 30,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 30
+   },
+   "example_codes": [
+    "FICBSUPM03531",
+    "FICBSUPM03532",
+    "FICBSUPM03533",
+    "FICBSUPM03599",
+    "FICBSUPM03600"
+   ],
+   "member_tables": [
+    "personal loan and nano finance under supervision"
+   ]
+  },
+  {
+   "family_id": "F070",
+   "theme": "consumer_credit",
+   "label": "personal loan under supervision",
+   "n_series": 9,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 9
+   },
+   "example_codes": [
+    "FICBSUPPLRM02547",
+    "FICBSUPPLRM02548",
+    "FICBSUPPLRM02549",
+    "FICBSUPPLRM02550",
+    "FICBSUPPLRM02551"
+   ],
+   "member_tables": [
+    "personal loan under supervision"
+   ]
+  },
+  {
+   "family_id": "F071",
+   "theme": "debt_securities",
+   "label": "domestic debt securities outstanding classified by holder",
+   "n_series": 121,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 121
+   },
+   "example_codes": [
+    "PF00000000Q00228",
+    "PF00000000Q00229",
+    "PF00000000Q00230",
+    "PF00000000Q00231",
+    "PF00000000Q00232"
+   ],
+   "member_tables": [
+    "domestic debt securities outstanding classified by holder"
+   ]
+  },
+  {
+   "family_id": "F072",
+   "theme": "debt_securities",
+   "label": "summary of debt securities sale/registration, redemption and outstanding",
+   "n_series": 54,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 54
+   },
+   "example_codes": [
+    "FMDSSUAMTM00001",
+    "FMDSSUAMTM00003",
+    "FMDSSUAMTM00005",
+    "FMDSSUAMTM00007",
+    "FMDSSUAMTM00009"
+   ],
+   "member_tables": [
+    "summary of debt securities sale/registration, redemption and outstanding"
+   ]
+  },
+  {
+   "family_id": "F073",
+   "theme": "debt_securities",
+   "label": "new private securities issue in domestic classified by types of businesses",
+   "n_series": 31,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 31
+   },
+   "example_codes": [
+    "FMCMNPVISBAGRM00047",
+    "FMCMNPVISBAGRM00062",
+    "FMCMNPVISBCONM00052",
+    "FMCMNPVISBCONM00067",
+    "FMCMNPVISBELEM00051"
+   ],
+   "member_tables": [
+    "new private securities issue in domestic classified by types of businesses"
+   ]
+  },
+  {
+   "family_id": "F074",
+   "theme": "debt_securities",
+   "label": "new issuances of securities",
+   "n_series": 24,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 24
+   },
+   "example_codes": [
+    "FMCMNISSUBOTFM00019",
+    "FMCMNISSUCOMMM00023",
+    "FMCMNISSUDBENM00021",
+    "FMCMNISSUDBENM00036",
+    "FMCMNISSUDEBTM00026"
+   ],
+   "member_tables": [
+    "new issuances of securities"
+   ]
+  },
+  {
+   "family_id": "F075",
+   "theme": "debt_securities",
+   "label": "the outstanding of securities",
+   "n_series": 20,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 20
+   },
+   "example_codes": [
+    "FMCMOUTSSECMSM00083",
+    "FMCMOUTSSECOSM00087",
+    "FMCMOUTSSEDESM00089",
+    "FMCMOUTSSEGOVM00076",
+    "FMCMOUTSSEGOVM00093"
+   ],
+   "member_tables": [
+    "the outstanding of securities"
+   ]
+  },
+  {
+   "family_id": "F076",
+   "theme": "debt_securities",
+   "label": "private sectors loans and debt securities",
+   "n_series": 18,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 18
+   },
+   "example_codes": [
+    "ECMFPS00LTPSM000950",
+    "ECMFPS00LTPSM000951",
+    "ECMFPS00LTPSM000952",
+    "ECMFPS00LTPSM000953",
+    "ECMFPS00LTPSM000954"
+   ],
+   "member_tables": [
+    "private sectors loans and debt securities"
+   ]
+  },
+  {
+   "family_id": "F077",
+   "theme": "debt_securities",
+   "label": "new issuance of private debt securities by sector",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 10
+   },
+   "example_codes": [
+    "FMCMNPVISAGRIM00041",
+    "FMCMNPVISBANKM00039",
+    "FMCMNPVISCOMMM00038",
+    "FMCMNPVISCONSM00037",
+    "FMCMNPVISELECM00044"
+   ],
+   "member_tables": [
+    "new issuance of private debt securities by sector"
+   ]
+  },
+  {
+   "family_id": "F078",
+   "theme": "debt_securities",
+   "label": "summary of debt securities outstanding classified by groups of holders - all types of debt",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 10
+   },
+   "example_codes": [
+    "FMDSSUOABOTM00055",
+    "FMDSSUOACTGM00058",
+    "FMDSSUOAFINM00057",
+    "FMDSSUOAHHNM00061",
+    "FMDSSUOALOGM00059"
+   ],
+   "member_tables": [
+    "summary of debt securities outstanding classified by groups of holders - all types of debt"
+   ]
+  },
+  {
+   "family_id": "F079",
+   "theme": "debt_securities",
+   "label": "summary of debt securities outstanding classified by groups of holders - bank of thailand",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 10
+   },
+   "example_codes": [
+    "FMDSSUOCBOTM00085",
+    "FMDSSUOCCTGM00089",
+    "FMDSSUOCFINM00087",
+    "FMDSSUOCHHNM00092",
+    "FMDSSUOCLOGM00090"
+   ],
+   "member_tables": [
+    "summary of debt securities outstanding classified by groups of holders - bank of thailand"
+   ]
+  },
+  {
+   "family_id": "F080",
+   "theme": "debt_securities",
+   "label": "summary of debt securities outstanding classified by groups of holders - debt restructuring bills",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 10
+   },
+   "example_codes": [
+    "FMDSSUORBOTM00115",
+    "FMDSSUORCTGM00119",
+    "FMDSSUORFINM00117",
+    "FMDSSUORHHNM00122",
+    "FMDSSUORLOGM00120"
+   ],
+   "member_tables": [
+    "summary of debt securities outstanding classified by groups of holders - debt restructuring bills"
+   ]
+  },
+  {
+   "family_id": "F081",
+   "theme": "debt_securities",
+   "label": "summary of debt securities outstanding classified by groups of holders - financial institutions development fund bonds",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 10
+   },
+   "example_codes": [
+    "FMDSSUOFBOTM00095",
+    "FMDSSUOFCTGM00099",
+    "FMDSSUOFFINM00097",
+    "FMDSSUOFHHNM00102",
+    "FMDSSUOFLOGM00100"
+   ],
+   "member_tables": [
+    "summary of debt securities outstanding classified by groups of holders - financial institutions development fund bonds"
+   ]
+  },
+  {
+   "family_id": "F082",
+   "theme": "debt_securities",
+   "label": "summary of debt securities outstanding classified by groups of holders - government bonds",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 10
+   },
+   "example_codes": [
+    "FMDSSUOGBOTM00065",
+    "FMDSSUOGCTGM00069",
+    "FMDSSUOGFINM00067",
+    "FMDSSUOGHHNM00072",
+    "FMDSSUOGLOGM00070"
+   ],
+   "member_tables": [
+    "summary of debt securities outstanding classified by groups of holders - government bonds"
+   ]
+  },
+  {
+   "family_id": "F083",
+   "theme": "debt_securities",
+   "label": "summary of debt securities outstanding classified by groups of holders - state owned enterprises bonds",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 10
+   },
+   "example_codes": [
+    "FMDSSUOSBOTM00075",
+    "FMDSSUOSCTGM00079",
+    "FMDSSUOSFINM00077",
+    "FMDSSUOSHHNM00082",
+    "FMDSSUOSLOGM00080"
+   ],
+   "member_tables": [
+    "summary of debt securities outstanding classified by groups of holders - state owned enterprises bonds"
+   ]
+  },
+  {
+   "family_id": "F084",
+   "theme": "direct_investment",
+   "label": "foreign direct investment (inflow) classified by country and business sector of thai investors",
+   "n_series": 2640,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 2640
+   },
+   "example_codes": [
+    "XTFDIICOBUQ07641",
+    "XTFDIICOBUQ07642",
+    "XTFDIICOBUQ07643",
+    "XTFDIICOBUQ07644",
+    "XTFDIICOBUQ07645"
+   ],
+   "member_tables": [
+    "foreign direct investment (inflow) classified by country and business sector of thai investors"
+   ]
+  },
+  {
+   "family_id": "F085",
+   "theme": "direct_investment",
+   "label": "foreign direct investment (outflow) classified by country and business sector of thai investors",
+   "n_series": 2640,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 2640
+   },
+   "example_codes": [
+    "XTFDIOCOBUQ08961",
+    "XTFDIOCOBUQ08962",
+    "XTFDIOCOBUQ08963",
+    "XTFDIOCOBUQ08964",
+    "XTFDIOCOBUQ08965"
+   ],
+   "member_tables": [
+    "foreign direct investment (outflow) classified by country and business sector of thai investors"
+   ]
+  },
+  {
+   "family_id": "F086",
+   "theme": "direct_investment",
+   "label": "foreign direct investment classified by country and business sector of thai investors",
+   "n_series": 2638,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 2638
+   },
+   "example_codes": [
+    "XTFDINCOBUQ10281",
+    "XTFDINCOBUQ10282",
+    "XTFDINCOBUQ10283",
+    "XTFDINCOBUQ10284",
+    "XTFDINCOBUQ10285"
+   ],
+   "member_tables": [
+    "foreign direct investment classified by country and business sector of thai investors"
+   ]
+  },
+  {
+   "family_id": "F087",
+   "theme": "direct_investment",
+   "label": "thai direct investment abroad (inflow) classified by country and business sector of thai investors",
+   "n_series": 1482,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 1482
+   },
+   "example_codes": [
+    "XTTDIICOBUQ03197",
+    "XTTDIICOBUQ03198",
+    "XTTDIICOBUQ03199",
+    "XTTDIICOBUQ03200",
+    "XTTDIICOBUQ03201"
+   ],
+   "member_tables": [
+    "thai direct investment abroad (inflow) classified by country and business sector of thai investors"
+   ]
+  },
+  {
+   "family_id": "F088",
+   "theme": "direct_investment",
+   "label": "thai direct investment abroad (outflow) classified by country and business sector of thai investors",
+   "n_series": 1482,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 1482
+   },
+   "example_codes": [
+    "XTTDIOCOBUQ03938",
+    "XTTDIOCOBUQ03939",
+    "XTTDIOCOBUQ03940",
+    "XTTDIOCOBUQ03941",
+    "XTTDIOCOBUQ03942"
+   ],
+   "member_tables": [
+    "thai direct investment abroad (outflow) classified by country and business sector of thai investors"
+   ]
+  },
+  {
+   "family_id": "F089",
+   "theme": "direct_investment",
+   "label": "thai direct investment abroad classified by country and business sector of thai investors",
+   "n_series": 1480,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 1480
+   },
+   "example_codes": [
+    "XTTDINCOBUQ04679",
+    "XTTDINCOBUQ04680",
+    "XTTDINCOBUQ04681",
+    "XTTDINCOBUQ04682",
+    "XTTDINCOBUQ04683"
+   ],
+   "member_tables": [
+    "thai direct investment abroad classified by country and business sector of thai investors"
+   ]
+  },
+  {
+   "family_id": "F090",
+   "theme": "direct_investment",
+   "label": "foreign direct investment classified by country",
+   "n_series": 110,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 110
+   },
+   "example_codes": [
+    "XTFDINCO00Q02622",
+    "XTFDINCO00Q02623",
+    "XTFDINCO00Q02624",
+    "XTFDINCO00Q02625",
+    "XTFDINCO00Q02626"
+   ],
+   "member_tables": [
+    "foreign direct investment classified by country"
+   ]
+  },
+  {
+   "family_id": "F091",
+   "theme": "direct_investment",
+   "label": "thai direct investment abroad classified by country",
+   "n_series": 78,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 78
+   },
+   "example_codes": [
+    "XTTDINCO00Q02506",
+    "XTTDINCO00Q02507",
+    "XTTDINCO00Q02508",
+    "XTTDINCO00Q02509",
+    "XTTDINCO00Q02510"
+   ],
+   "member_tables": [
+    "thai direct investment abroad classified by country"
+   ]
+  },
+  {
+   "family_id": "F092",
+   "theme": "direct_investment",
+   "label": "foreign affiliates statistics - inward fats classified by business",
+   "n_series": 64,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Annual": 64
+   },
+   "example_codes": [
+    "XTIMAFBU00Y03133",
+    "XTIMAFBU00Y03134",
+    "XTIMAFBU00Y03135",
+    "XTIMAFBU00Y03136",
+    "XTIMAFBU00Y03137"
+   ],
+   "member_tables": [
+    "foreign affiliates statistics - inward fats classified by business"
+   ]
+  },
+  {
+   "family_id": "F093",
+   "theme": "direct_investment",
+   "label": "foreign direct investment position classified by country",
+   "n_series": 54,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 54
+   },
+   "example_codes": [
+    "XTFDISCO00Q02928",
+    "XTFDISCO00Q02929",
+    "XTFDISCO00Q02930",
+    "XTFDISCO00Q02931",
+    "XTFDISCO00Q02932"
+   ],
+   "member_tables": [
+    "foreign direct investment position classified by country"
+   ]
+  },
+  {
+   "family_id": "F094",
+   "theme": "direct_investment",
+   "label": "foreign direct investment classified by business sector of thai enterprises",
+   "n_series": 48,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 48
+   },
+   "example_codes": [
+    "XTFDINBU00Q02732",
+    "XTFDINBU00Q02733",
+    "XTFDINBU00Q02734",
+    "XTFDINBU00Q02735",
+    "XTFDINBU00Q02736"
+   ],
+   "member_tables": [
+    "foreign direct investment classified by business sector of thai enterprises"
+   ]
+  },
+  {
+   "family_id": "F095",
+   "theme": "direct_investment",
+   "label": "thai direct investment position abroad classified by country",
+   "n_series": 38,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 38
+   },
+   "example_codes": [
+    "XTTDISCO00Q02982",
+    "XTTDISCO00Q02983",
+    "XTTDISCO00Q02984",
+    "XTTDISCO00Q02985",
+    "XTTDISCO00Q02986"
+   ],
+   "member_tables": [
+    "thai direct investment position abroad classified by country"
+   ]
+  },
+  {
+   "family_id": "F096",
+   "theme": "direct_investment",
+   "label": "thai direct investment abroad classified by business sector of thai investors",
+   "n_series": 36,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 36
+   },
+   "example_codes": [
+    "XTTDINBU00Q02584",
+    "XTTDINBU00Q02585",
+    "XTTDINBU00Q02586",
+    "XTTDINBU00Q02587",
+    "XTTDINBU00Q02588"
+   ],
+   "member_tables": [
+    "thai direct investment abroad classified by business sector of thai investors"
+   ]
+  },
+  {
+   "family_id": "F097",
+   "theme": "direct_investment",
+   "label": "foreign direct investment position classified by business sector of thai enterprises",
+   "n_series": 26,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 26
+   },
+   "example_codes": [
+    "XTFDISBU00Q03086",
+    "XTFDISBU00Q03087",
+    "XTFDISBU00Q03088",
+    "XTFDISBU00Q03089",
+    "XTFDISBU00Q03090"
+   ],
+   "member_tables": [
+    "foreign direct investment position classified by business sector of thai enterprises"
+   ]
+  },
+  {
+   "family_id": "F098",
+   "theme": "direct_investment",
+   "label": "thai direct investment position abroad (in equity) classified by business sector of direct investment enterprises",
+   "n_series": 25,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Annual": 25
+   },
+   "example_codes": [
+    "XTTDISBUNRY15559",
+    "XTTDISBUNRY15560",
+    "XTTDISBUNRY15561",
+    "XTTDISBUNRY15562",
+    "XTTDISBUNRY15563"
+   ],
+   "member_tables": [
+    "thai direct investment position abroad (in equity) classified by business sector of direct investment enterprises"
+   ]
+  },
+  {
+   "family_id": "F099",
+   "theme": "direct_investment",
+   "label": "thai direct investment position abroad classified by business sector of thai investors",
+   "n_series": 21,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 21
+   },
+   "example_codes": [
+    "XTTDISBU00Q03112",
+    "XTTDISBU00Q03113",
+    "XTTDISBU00Q03114",
+    "XTTDISBU00Q03115",
+    "XTTDISBU00Q03116"
+   ],
+   "member_tables": [
+    "thai direct investment position abroad classified by business sector of thai investors"
+   ]
+  },
+  {
+   "family_id": "F100",
+   "theme": "domestic_demand_indicators",
+   "label": "retail sales index",
+   "n_series": 72,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 72
+   },
+   "example_codes": [
+    "EITRADERETM00384",
+    "EITRADERETM00385",
+    "EITRADERETM00386",
+    "EITRADERETM00387",
+    "EITRADERETM00388"
+   ],
+   "member_tables": [
+    "retail sales index"
+   ]
+  },
+  {
+   "family_id": "F101",
+   "theme": "domestic_demand_indicators",
+   "label": "private consumption index and components (seasonally adjusted)",
+   "n_series": 65,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 65
+   },
+   "example_codes": [
+    "EIPCIM00016",
+    "EIPCIM00017",
+    "EIPCIM00018",
+    "EIPCIM00019",
+    "EIPCIM00020"
+   ],
+   "member_tables": [
+    "private consumption index and components (seasonally adjusted)"
+   ]
+  },
+  {
+   "family_id": "F102",
+   "theme": "domestic_demand_indicators",
+   "label": "wholesales index",
+   "n_series": 46,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 46
+   },
+   "example_codes": [
+    "EITRADEWHOM00420",
+    "EITRADEWHOM00421",
+    "EITRADEWHOM00422",
+    "EITRADEWHOM00423",
+    "EITRADEWHOM00424"
+   ],
+   "member_tables": [
+    "wholesales index"
+   ]
+  },
+  {
+   "family_id": "F103",
+   "theme": "domestic_demand_indicators",
+   "label": "domestic_demand_indicators: assorted small tables",
+   "n_series": 13,
+   "n_tables_merged": 3,
+   "frequencies": {
+    "Monthly": 13
+   },
+   "example_codes": [
+    "RGNEPCIM00017",
+    "RGNEPCIM00018",
+    "RGNEPCIM00019",
+    "RGNEPCIM00020",
+    "RGNEPCIM00021"
+   ],
+   "member_tables": [
+    "private consumption indicators of the northeastern region",
+    "private consumption indicators of the southern region",
+    "wholesales index and retail sales index of the northern region"
+   ]
+  },
+  {
+   "family_id": "F104",
+   "theme": "domestic_demand_indicators",
+   "label": "private investment index and components (seasonally adjusted)",
+   "n_series": 12,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 12
+   },
+   "example_codes": [
+    "EIPIIM00057",
+    "EIPIIM00058",
+    "EIPIIM00059",
+    "EIPIIM00060",
+    "EIPIIM00061"
+   ],
+   "member_tables": [
+    "private investment index and components (seasonally adjusted)"
+   ]
+  },
+  {
+   "family_id": "F105",
+   "theme": "domestic_demand_indicators",
+   "label": "pii and components (seasonally adjusted)",
+   "n_series": 11,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 11
+   },
+   "example_codes": [
+    "EIPIIM00046",
+    "EIPIIM00047",
+    "EIPIIM00048",
+    "EIPIIM00049",
+    "EIPIIM00050"
+   ],
+   "member_tables": [
+    "pii and components (seasonally adjusted)"
+   ]
+  },
+  {
+   "family_id": "F106",
+   "theme": "domestic_demand_indicators",
+   "label": "private investment indicators of the southern region",
+   "n_series": 11,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 11
+   },
+   "example_codes": [
+    "RGSRPIIM00031",
+    "RGSRPIIM00032",
+    "RGSRPIIM00033",
+    "RGSRPIIM00034",
+    "RGSRPIIM00035"
+   ],
+   "member_tables": [
+    "private investment indicators of the southern region"
+   ]
+  },
+  {
+   "family_id": "F107",
+   "theme": "domestic_demand_indicators",
+   "label": "private investment indicators of the nothern region",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 10
+   },
+   "example_codes": [
+    "RGNRPIIM00044",
+    "RGNRPIIM00045",
+    "RGNRPIIM00046",
+    "RGNRPIIM00047",
+    "RGNRPIIM00048"
+   ],
+   "member_tables": [
+    "private investment indicators of the nothern region"
+   ]
+  },
+  {
+   "family_id": "F108",
+   "theme": "domestic_demand_indicators",
+   "label": "private investment indicators in the northeastern region",
+   "n_series": 9,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 9
+   },
+   "example_codes": [
+    "RGNEPIIM00023",
+    "RGNEPIIM00024",
+    "RGNEPIIM00025",
+    "RGNEPIIM00026",
+    "RGNEPIIM00027"
+   ],
+   "member_tables": [
+    "private investment indicators in the northeastern region"
+   ]
+  },
+  {
+   "family_id": "F109",
+   "theme": "domestic_demand_indicators",
+   "label": "private consumption index and indicators of the northern region",
+   "n_series": 8,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 8
+   },
+   "example_codes": [
+    "RGNRFMCGM00043",
+    "RGNRPCIM00036",
+    "RGNRPCIM00037",
+    "RGNRPCIM00038",
+    "RGNRPCIM00039"
+   ],
+   "member_tables": [
+    "private consumption index and indicators of the northern region"
+   ]
+  },
+  {
+   "family_id": "F110",
+   "theme": "equity_market",
+   "label": "set & external stock market indexes",
+   "n_series": 12,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Daily": 12
+   },
+   "example_codes": [
+    "FMCMINDEXASXD00012",
+    "FMCMINDEXDJID00002",
+    "FMCMINDEXFTSD00004",
+    "FMCMINDEXHISD00006",
+    "FMCMINDEXJSXD00009"
+   ],
+   "member_tables": [
+    "set & external stock market indexes"
+   ]
+  },
+  {
+   "family_id": "F111",
+   "theme": "exchange_rates",
+   "label": "rates of exchange of commercial banks in bangkok metropolis",
+   "n_series": 165,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Daily": 165
+   },
+   "example_codes": [
+    "FMEXRAEDAVGBTD015686",
+    "FMEXRAEDAVGMDD015688",
+    "FMEXRAEDAVGSLD015687",
+    "FMEXRAUDAVGBSD015633",
+    "FMEXRAUDAVGBTD015634"
+   ],
+   "member_tables": [
+    "rates of exchange of commercial banks in bangkok metropolis"
+   ]
+  },
+  {
+   "family_id": "F112",
+   "theme": "exchange_rates",
+   "label": "spot rate and swap point",
+   "n_series": 8,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Daily": 8
+   },
+   "example_codes": [
+    "FMRTSPOTBIDD015787",
+    "FMRTSPOTOFFD015788",
+    "FMRTSWAPBID1MD015789",
+    "FMRTSWAPBID3MD015791",
+    "FMRTSWAPBID6MD015793"
+   ],
+   "member_tables": [
+    "spot rate and swap point"
+   ]
+  },
+  {
+   "family_id": "F113",
+   "theme": "exchange_rates",
+   "label": "exchange_rates: assorted small tables",
+   "n_series": 2,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 2
+   },
+   "example_codes": [
+    "EINEERM00071",
+    "EIREERM00072"
+   ],
+   "member_tables": [
+    "nominal effective exchange rate (neer) and real effective exchange rate (reer)"
+   ]
+  },
+  {
+   "family_id": "F114",
+   "theme": "external_position",
+   "label": "external debt",
+   "n_series": 93,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 93
+   },
+   "example_codes": [
+    "XTEDBT0000Q00718",
+    "XTEDBT0000Q00719",
+    "XTEDBT0000Q00720",
+    "XTEDBT0000Q00721",
+    "XTEDBT0000Q00722"
+   ],
+   "member_tables": [
+    "external debt"
+   ]
+  },
+  {
+   "family_id": "F115",
+   "theme": "external_position",
+   "label": "thailands international investment position classified by type of capital",
+   "n_series": 73,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 73
+   },
+   "example_codes": [
+    "XTIIP0ASSTQ00811",
+    "XTIIP0ASSTQ00812",
+    "XTIIP0ASSTQ00813",
+    "XTIIP0ASSTQ00814",
+    "XTIIP0ASSTQ00815"
+   ],
+   "member_tables": [
+    "thailands international investment position classified by type of capital"
+   ]
+  },
+  {
+   "family_id": "F116",
+   "theme": "external_position",
+   "label": "thailands international investment position classified by sector",
+   "n_series": 12,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 12
+   },
+   "example_codes": [
+    "XTIIP0ASSTQ02920",
+    "XTIIP0ASSTQ02921",
+    "XTIIP0ASSTQ02922",
+    "XTIIP0ASSTQ02923",
+    "XTIIP0LIABQ02924"
+   ],
+   "member_tables": [
+    "thailands international investment position classified by sector"
+   ]
+  },
+  {
+   "family_id": "F117",
+   "theme": "external_position",
+   "label": "government domestic and external debt outstanding",
+   "n_series": 11,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 11
+   },
+   "example_codes": [
+    "PF00000000M00067",
+    "PF00000000M00068",
+    "PFBOT00000M00058",
+    "PFCG000000M00061",
+    "PFHH000000M00065"
+   ],
+   "member_tables": [
+    "government domestic and external debt outstanding"
+   ]
+  },
+  {
+   "family_id": "F118",
+   "theme": "fiscal",
+   "label": "cross-classification of functional and economic classifications of government expense",
+   "n_series": 121,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 121
+   },
+   "example_codes": [
+    "PFCG000000M000531",
+    "PFCG000000M000532",
+    "PFCG000000M000533",
+    "PFCG000000M000534",
+    "PFCG000000M000535"
+   ],
+   "member_tables": [
+    "cross-classification of functional and economic classifications of government expense"
+   ]
+  },
+  {
+   "family_id": "F119",
+   "theme": "fiscal",
+   "label": "government domestic debt outstanding classified by holders",
+   "n_series": 57,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 57
+   },
+   "example_codes": [
+    "PF00000000M00057",
+    "PF0000BONDM00001",
+    "PF0000BONDM00013",
+    "PF0000BONDM00023",
+    "PF0000BONDM00033"
+   ],
+   "member_tables": [
+    "government domestic debt outstanding classified by holders"
+   ]
+  },
+  {
+   "family_id": "F120",
+   "theme": "fiscal",
+   "label": "statement of sources and uses of cash",
+   "n_series": 57,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 57
+   },
+   "example_codes": [
+    "PFCG000000M000457",
+    "PFCG000000M000458",
+    "PFCG000000M000459",
+    "PFCG000000M000460",
+    "PFCG000000M000461"
+   ],
+   "member_tables": [
+    "statement of sources and uses of cash"
+   ]
+  },
+  {
+   "family_id": "F121",
+   "theme": "fiscal",
+   "label": "government and state enterprise domestic debt outstanding classified by remaining maturity",
+   "n_series": 41,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 41
+   },
+   "example_codes": [
+    "PF00000000M000432",
+    "PF00000000M000443",
+    "PF00000000M000456",
+    "PF0000BONDM000433",
+    "PF0000BONDM000434"
+   ],
+   "member_tables": [
+    "government and state enterprise domestic debt outstanding classified by remaining maturity"
+   ]
+  },
+  {
+   "family_id": "F122",
+   "theme": "fiscal",
+   "label": "government expense classified by economic",
+   "n_series": 34,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 34
+   },
+   "example_codes": [
+    "PFCG000000M000497",
+    "PFCG000000M000498",
+    "PFCG000000M000499",
+    "PFCG000000M000500",
+    "PFCG000000M000501"
+   ],
+   "member_tables": [
+    "government expense classified by economic"
+   ]
+  },
+  {
+   "family_id": "F123",
+   "theme": "fiscal",
+   "label": "state enterprise domestic debt outstanding classified by holders and by financial and non-financial",
+   "n_series": 31,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 31
+   },
+   "example_codes": [
+    "PF00000000M00093",
+    "PF00000000M00094",
+    "PF00000000M00095",
+    "PF00000000M00096",
+    "PF00000000M00097"
+   ],
+   "member_tables": [
+    "state enterprise domestic debt outstanding classified by holders and by financial and non-financial"
+   ]
+  },
+  {
+   "family_id": "F124",
+   "theme": "fiscal",
+   "label": "government saving bond classified by purposes holders and remaining maturities",
+   "n_series": 22,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 22
+   },
+   "example_codes": [
+    "PF0000BONDM000665",
+    "PF0000BONDM000684",
+    "PF0000BONDM000685",
+    "PF0000BONDM000686",
+    "PFBOT0BONDM000666"
+   ],
+   "member_tables": [
+    "government saving bond classified by purposes holders and remaining maturities"
+   ]
+  },
+  {
+   "family_id": "F125",
+   "theme": "fiscal",
+   "label": "government and state enterprise domestic debt outstanding classified by instruments",
+   "n_series": 17,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 17
+   },
+   "example_codes": [
+    "PF00000000M000418",
+    "PF00000000M000427",
+    "PF00000000M000431",
+    "PF00000000M00102",
+    "PF0000BONDM000419"
+   ],
+   "member_tables": [
+    "government and state enterprise domestic debt outstanding classified by instruments"
+   ]
+  },
+  {
+   "family_id": "F126",
+   "theme": "fiscal",
+   "label": "government debt outstanding classified by residence of creditors",
+   "n_series": 13,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 13
+   },
+   "example_codes": [
+    "PF00000000M000652",
+    "PF00000000M000661",
+    "PF00000000M000664",
+    "PFBOT00000M000653",
+    "PFCG000000M000656"
+   ],
+   "member_tables": [
+    "government debt outstanding classified by residence of creditors"
+   ]
+  },
+  {
+   "family_id": "F127",
+   "theme": "fiscal",
+   "label": "government expenditure classified by function",
+   "n_series": 11,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 11
+   },
+   "example_codes": [
+    "PFCG000000M000486",
+    "PFCG000000M000487",
+    "PFCG000000M000488",
+    "PFCG000000M000489",
+    "PFCG000000M000490"
+   ],
+   "member_tables": [
+    "government expenditure classified by function"
+   ]
+  },
+  {
+   "family_id": "F128",
+   "theme": "fiscal",
+   "label": "government expense classified by function",
+   "n_series": 11,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 11
+   },
+   "example_codes": [
+    "PFCG000000M00267",
+    "PFCG000000M00268",
+    "PFCG000000M00269",
+    "PFCG000000M00270",
+    "PFCG000000M00271"
+   ],
+   "member_tables": [
+    "government expense classified by function"
+   ]
+  },
+  {
+   "family_id": "F129",
+   "theme": "fiscal",
+   "label": "summary of debt securities outstanding classified by groups of holders - treasury bills",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 10
+   },
+   "example_codes": [
+    "FMDSSUOTBOTM00105",
+    "FMDSSUOTCTGM00109",
+    "FMDSSUOTFINM00107",
+    "FMDSSUOTHHNM00112",
+    "FMDSSUOTLOGM00110"
+   ],
+   "member_tables": [
+    "summary of debt securities outstanding classified by groups of holders - treasury bills"
+   ]
+  },
+  {
+   "family_id": "F130",
+   "theme": "fiscal",
+   "label": "government debt securities settlement transactions",
+   "n_series": 8,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 8
+   },
+   "example_codes": [
+    "PSBSM000001",
+    "PSBSM000002",
+    "PSBSM000003",
+    "PSBSM000004",
+    "PSBSM000005"
+   ],
+   "member_tables": [
+    "government debt securities settlement transactions"
+   ]
+  },
+  {
+   "family_id": "F131",
+   "theme": "fiscal",
+   "label": "value of government debt securities settlement transactions classified by business type",
+   "n_series": 8,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 8
+   },
+   "example_codes": [
+    "PSBSM000009",
+    "PSBSM000010",
+    "PSBSM000011",
+    "PSBSM000012",
+    "PSBSM000013"
+   ],
+   "member_tables": [
+    "value of government debt securities settlement transactions classified by business type"
+   ]
+  },
+  {
+   "family_id": "F132",
+   "theme": "foreign_trade",
+   "label": "trade classified by country",
+   "n_series": 336,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 336
+   },
+   "example_codes": [
+    "XTEXIMCOXMM00026",
+    "XTEXIMCOXMM00027",
+    "XTEXIMCOXMM00028",
+    "XTEXIMCOXMM00029",
+    "XTEXIMCOXMM00030"
+   ],
+   "member_tables": [
+    "trade classified by country"
+   ]
+  },
+  {
+   "family_id": "F133",
+   "theme": "foreign_trade",
+   "label": "total value and quantity of exports classified by product group",
+   "n_series": 192,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 192
+   },
+   "example_codes": [
+    "XTEXIMPGX0M00694",
+    "XTEXIMPGX0M00695",
+    "XTEXIMPGX0M00696",
+    "XTEXIMPGX0M00697",
+    "XTEXIMPGX0M00698"
+   ],
+   "member_tables": [
+    "total value and quantity of exports classified by product group"
+   ]
+  },
+  {
+   "family_id": "F134",
+   "theme": "foreign_trade",
+   "label": "structure of export receipts from asean classified by currency",
+   "n_series": 160,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 80,
+    "Annual": 80
+   },
+   "example_codes": [
+    "XTXMSRQ00886",
+    "XTXMSRQ00887",
+    "XTXMSRQ00888",
+    "XTXMSRQ00889",
+    "XTXMSRQ00890"
+   ],
+   "member_tables": [
+    "structure of export receipts from asean classified by currency"
+   ]
+  },
+  {
+   "family_id": "F135",
+   "theme": "foreign_trade",
+   "label": "structure of import receipts from asean classified by currency",
+   "n_series": 160,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 80,
+    "Annual": 80
+   },
+   "example_codes": [
+    "XTXMSRQ00966",
+    "XTXMSRQ00967",
+    "XTXMSRQ00968",
+    "XTXMSRQ00969",
+    "XTXMSRQ00970"
+   ],
+   "member_tables": [
+    "structure of import receipts from asean classified by currency"
+   ]
+  },
+  {
+   "family_id": "F136",
+   "theme": "foreign_trade",
+   "label": "foreign trade through customs houses in the southern region",
+   "n_series": 88,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 88
+   },
+   "example_codes": [
+    "RGSRTRDTHBM00154",
+    "RGSRTRDTHBM00155",
+    "RGSRTRDTHBM00156",
+    "RGSRTRDTHBM00157",
+    "RGSRTRDTHBM00158"
+   ],
+   "member_tables": [
+    "foreign trade through customs houses in the southern region"
+   ]
+  },
+  {
+   "family_id": "F137",
+   "theme": "foreign_trade",
+   "label": "imports classified by economic classification",
+   "n_series": 70,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 70
+   },
+   "example_codes": [
+    "XTEXIMPGM0M00505",
+    "XTEXIMPGM0M00506",
+    "XTEXIMPGM0M00507",
+    "XTEXIMPGM0M00508",
+    "XTEXIMPGM0M00509"
+   ],
+   "member_tables": [
+    "imports classified by economic classification"
+   ]
+  },
+  {
+   "family_id": "F138",
+   "theme": "foreign_trade",
+   "label": "mports classified by economic classification",
+   "n_series": 70,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 70
+   },
+   "example_codes": [
+    "XTEXIMPGM0M00575",
+    "XTEXIMPGM0M00576",
+    "XTEXIMPGM0M00577",
+    "XTEXIMPGM0M00578",
+    "XTEXIMPGM0M00579"
+   ],
+   "member_tables": [
+    "mports classified by economic classification"
+   ]
+  },
+  {
+   "family_id": "F139",
+   "theme": "foreign_trade",
+   "label": "structure of export receipts from nafta classified by currency",
+   "n_series": 56,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 28,
+    "Annual": 28
+   },
+   "example_codes": [
+    "XTXMSRQ01294",
+    "XTXMSRQ01295",
+    "XTXMSRQ01296",
+    "XTXMSRQ01297",
+    "XTXMSRQ01298"
+   ],
+   "member_tables": [
+    "structure of export receipts from nafta classified by currency"
+   ]
+  },
+  {
+   "family_id": "F140",
+   "theme": "foreign_trade",
+   "label": "structure of import receipts from nafta classified by currency",
+   "n_series": 56,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 28,
+    "Annual": 28
+   },
+   "example_codes": [
+    "XTXMSRQ01322",
+    "XTXMSRQ01323",
+    "XTXMSRQ01324",
+    "XTXMSRQ01325",
+    "XTXMSRQ01326"
+   ],
+   "member_tables": [
+    "structure of import receipts from nafta classified by currency"
+   ]
+  },
+  {
+   "family_id": "F141",
+   "theme": "foreign_trade",
+   "label": "total quantity of exports through customs houses in the southern region",
+   "n_series": 44,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 44
+   },
+   "example_codes": [
+    "RGSRTRDM00066",
+    "RGSRTRDM00067",
+    "RGSRTRDM00068",
+    "RGSRTRDM00069",
+    "RGSRTRDM00070"
+   ],
+   "member_tables": [
+    "total quantity of exports through customs houses in the southern region"
+   ]
+  },
+  {
+   "family_id": "F142",
+   "theme": "foreign_trade",
+   "label": "foreign trade through customs houses in the northern region",
+   "n_series": 36,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 36
+   },
+   "example_codes": [
+    "RGNRTRDTHBM00072",
+    "RGNRTRDTHBM00073",
+    "RGNRTRDTHBM00074",
+    "RGNRTRDTHBM00075",
+    "RGNRTRDTHBM00076"
+   ],
+   "member_tables": [
+    "foreign trade through customs houses in the northern region"
+   ]
+  },
+  {
+   "family_id": "F143",
+   "theme": "foreign_trade",
+   "label": "trade classified by commodity group",
+   "n_series": 21,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 21
+   },
+   "example_codes": [
+    "XTEXIMPGXMM00002",
+    "XTEXIMPGXMM00003",
+    "XTEXIMPGXMM00004",
+    "XTEXIMPGXMM00005",
+    "XTEXIMPGXMM00006"
+   ],
+   "member_tables": [
+    "trade classified by commodity group"
+   ]
+  },
+  {
+   "family_id": "F144",
+   "theme": "foreign_trade",
+   "label": "structure of export receipts classified by currency",
+   "n_series": 20,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 10,
+    "Annual": 10
+   },
+   "example_codes": [
+    "XTXMSRQ01350",
+    "XTXMSRQ01351",
+    "XTXMSRQ01352",
+    "XTXMSRQ01353",
+    "XTXMSRQ01354"
+   ],
+   "member_tables": [
+    "structure of export receipts classified by currency"
+   ]
+  },
+  {
+   "family_id": "F145",
+   "theme": "foreign_trade",
+   "label": "structure of import receipts classified by currency",
+   "n_series": 20,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 10,
+    "Annual": 10
+   },
+   "example_codes": [
+    "XTXMSRQ01360",
+    "XTXMSRQ01361",
+    "XTXMSRQ01362",
+    "XTXMSRQ01363",
+    "XTXMSRQ01364"
+   ],
+   "member_tables": [
+    "structure of import receipts classified by currency"
+   ]
+  },
+  {
+   "family_id": "F146",
+   "theme": "foreign_trade",
+   "label": "export indices by product group (non seasonally adjusted)",
+   "n_series": 15,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 15
+   },
+   "example_codes": [
+    "EIEXQM00180",
+    "EIEXQM00183",
+    "EIEXQM00186",
+    "EIEXTHBM00178",
+    "EIEXTHBM00179"
+   ],
+   "member_tables": [
+    "export indices by product group (non seasonally adjusted)"
+   ]
+  },
+  {
+   "family_id": "F147",
+   "theme": "foreign_trade",
+   "label": "export indices by product group (seasonally adjusted)",
+   "n_series": 12,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 12
+   },
+   "example_codes": [
+    "EIEXSAQM00207",
+    "EIEXSAQM00210",
+    "EIEXSAQM00213",
+    "EIEXSAQM00216",
+    "EIEXSAUSDM00205"
+   ],
+   "member_tables": [
+    "export indices by product group (seasonally adjusted)"
+   ]
+  },
+  {
+   "family_id": "F148",
+   "theme": "foreign_trade",
+   "label": "import indices by economic classification (seasonally adjusted)",
+   "n_series": 12,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 12
+   },
+   "example_codes": [
+    "EIIMSAQM00195",
+    "EIIMSAQM00198",
+    "EIIMSAQM00201",
+    "EIIMSAQM00204",
+    "EIIMSAUSDM00193"
+   ],
+   "member_tables": [
+    "import indices by economic classification (seasonally adjusted)"
+   ]
+  },
+  {
+   "family_id": "F149",
+   "theme": "foreign_trade",
+   "label": "trade indices and terms of trade",
+   "n_series": 12,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 12
+   },
+   "example_codes": [
+    "EIEXQM00153",
+    "EIEXTHBM00151",
+    "EIEXTHBM00152",
+    "EIEXUSDM00158",
+    "EIEXUSDM00159"
+   ],
+   "member_tables": [
+    "trade indices and terms of trade"
+   ]
+  },
+  {
+   "family_id": "F150",
+   "theme": "foreign_trade",
+   "label": "foreign trade through customs houses in the northestern region",
+   "n_series": 11,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 11
+   },
+   "example_codes": [
+    "RGNETRDBM00032",
+    "RGNETRDBM00033",
+    "RGNETRDBM00034",
+    "RGNETRDBM00035",
+    "RGNETRDBM00036"
+   ],
+   "member_tables": [
+    "foreign trade through customs houses in the northestern region"
+   ]
+  },
+  {
+   "family_id": "F151",
+   "theme": "foreign_trade",
+   "label": "structure of export receipts classified by component",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 5,
+    "Annual": 5
+   },
+   "example_codes": [
+    "XTXMSRQ01370",
+    "XTXMSRQ01371",
+    "XTXMSRQ01372",
+    "XTXMSRQ01373",
+    "XTXMSRQ01374"
+   ],
+   "member_tables": [
+    "structure of export receipts classified by component"
+   ]
+  },
+  {
+   "family_id": "F152",
+   "theme": "foreign_trade",
+   "label": "structure of export receipts from japan classified by currency",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 5,
+    "Annual": 5
+   },
+   "example_codes": [
+    "XTXMSRQ01284",
+    "XTXMSRQ01285",
+    "XTXMSRQ01286",
+    "XTXMSRQ01287",
+    "XTXMSRQ01288"
+   ],
+   "member_tables": [
+    "structure of export receipts from japan classified by currency"
+   ]
+  },
+  {
+   "family_id": "F153",
+   "theme": "foreign_trade",
+   "label": "structure of import receipts classified by component",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 5,
+    "Annual": 5
+   },
+   "example_codes": [
+    "XTXMSRQ01375",
+    "XTXMSRQ01376",
+    "XTXMSRQ01377",
+    "XTXMSRQ01378",
+    "XTXMSRQ01379"
+   ],
+   "member_tables": [
+    "structure of import receipts classified by component"
+   ]
+  },
+  {
+   "family_id": "F154",
+   "theme": "foreign_trade",
+   "label": "structure of import receipts from japan classified by currency",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 5,
+    "Annual": 5
+   },
+   "example_codes": [
+    "XTXMSRQ01289",
+    "XTXMSRQ01290",
+    "XTXMSRQ01291",
+    "XTXMSRQ01292",
+    "XTXMSRQ01293"
+   ],
+   "member_tables": [
+    "structure of import receipts from japan classified by currency"
+   ]
+  },
+  {
+   "family_id": "F155",
+   "theme": "foreign_trade",
+   "label": "import indices by economic classification (non seasonal adjusted)",
+   "n_series": 9,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 9
+   },
+   "example_codes": [
+    "EIIMQM00165",
+    "EIIMQM00168",
+    "EIIMQM00171",
+    "EIIMTHBM00163",
+    "EIIMTHBM00164"
+   ],
+   "member_tables": [
+    "import indices by economic classification (non seasonal adjusted)"
+   ]
+  },
+  {
+   "family_id": "F156",
+   "theme": "foreign_trade",
+   "label": "foreign_trade: assorted small tables",
+   "n_series": 6,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 6
+   },
+   "example_codes": [
+    "EIIMUSDM00172",
+    "EIIMUSDM00173",
+    "EIIMUSDM00174",
+    "EIIMUSDM00175",
+    "EIIMUSDM00176"
+   ],
+   "member_tables": [
+    "import indices by economic classification (non seasonally adjusted)"
+   ]
+  },
+  {
+   "family_id": "F157",
+   "theme": "fx_reserves",
+   "label": "international reserves",
+   "n_series": 12,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 12
+   },
+   "example_codes": [
+    "XTRSV00000M00694",
+    "XTRSV00000M00695",
+    "XTRSV00000M00696",
+    "XTRSV00000M00697",
+    "XTRSV00000M00698"
+   ],
+   "member_tables": [
+    "international reserves"
+   ]
+  },
+  {
+   "family_id": "F158",
+   "theme": "fx_reserves",
+   "label": "international reserves (weekly)",
+   "n_series": 12,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Weekly": 12
+   },
+   "example_codes": [
+    "XTRSV00000W00706",
+    "XTRSV00000W00707",
+    "XTRSV00000W00708",
+    "XTRSV00000W00709",
+    "XTRSV00000W00710"
+   ],
+   "member_tables": [
+    "international reserves (weekly)"
+   ]
+  },
+  {
+   "family_id": "F159",
+   "theme": "industrial_activity",
+   "label": "service production index",
+   "n_series": 18,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 18
+   },
+   "example_codes": [
+    "EISPIM00507",
+    "EISPIM00508",
+    "EISPIM00509",
+    "EISPIM00510",
+    "EISPIM00511"
+   ],
+   "member_tables": [
+    "service production index"
+   ]
+  },
+  {
+   "family_id": "F160",
+   "theme": "industrial_activity",
+   "label": "industrial_activity: assorted small tables",
+   "n_series": 5,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 5
+   },
+   "example_codes": [
+    "RGSRMANUM00017",
+    "RGSRMANUM00018",
+    "RGSRMANUM00019",
+    "RGSRMANUM00020",
+    "RGSRMANUM00021"
+   ],
+   "member_tables": [
+    "manufacturing production in the southern region"
+   ]
+  },
+  {
+   "family_id": "F161",
+   "theme": "interest_rates",
+   "label": "interest rates in financial market",
+   "n_series": 330,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 330
+   },
+   "example_codes": [
+    "FMRTINTM00001",
+    "FMRTINTM00002",
+    "FMRTINTM00003",
+    "FMRTINTM00004",
+    "FMRTINTM00005"
+   ],
+   "member_tables": [
+    "interest rates in financial market"
+   ]
+  },
+  {
+   "family_id": "F162",
+   "theme": "interest_rates",
+   "label": "interbank transactions",
+   "n_series": 52,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Daily": 52
+   },
+   "example_codes": [
+    "FMRTIB12MAVGD015838",
+    "FMRTIB12MMDD015837",
+    "FMRTIB12MMND015836",
+    "FMRTIB12MMXD015835",
+    "FMRTIB1MAVGD015818"
+   ],
+   "member_tables": [
+    "interbank transactions"
+   ]
+  },
+  {
+   "family_id": "F163",
+   "theme": "interest_rates",
+   "label": "external interest rates",
+   "n_series": 38,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Daily": 38
+   },
+   "example_codes": [
+    "FMRTLIBEUR12MD015772",
+    "FMRTLIBEUR1MD015767",
+    "FMRTLIBEUR1WKD015766",
+    "FMRTLIBEUR2MD015768",
+    "FMRTLIBEUR3MD015769"
+   ],
+   "member_tables": [
+    "external interest rates"
+   ]
+  },
+  {
+   "family_id": "F164",
+   "theme": "interest_rates",
+   "label": "monetary authority survey",
+   "n_series": 29,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 29
+   },
+   "example_codes": [
+    "MFBOT0SV00M00001",
+    "MFBOT0SV00M00002",
+    "MFBOT0SV00M00003",
+    "MFBOT0SV00M00004",
+    "MFBOT0SV00M00005"
+   ],
+   "member_tables": [
+    "monetary authority survey"
+   ]
+  },
+  {
+   "family_id": "F165",
+   "theme": "interest_rates",
+   "label": "changes in authorized capital of registered companies and partnerships",
+   "n_series": 24,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 24
+   },
+   "example_codes": [
+    "RLREGTCHGM00001",
+    "RLREGTCHGM00002",
+    "RLREGTCHGM00003",
+    "RLREGTCHGM00004",
+    "RLREGTCHGM00005"
+   ],
+   "member_tables": [
+    "changes in authorized capital of registered companies and partnerships"
+   ]
+  },
+  {
+   "family_id": "F166",
+   "theme": "interest_rates",
+   "label": "commercial banks foreign currency interest rate swap outstanding classified by counter parties",
+   "n_series": 20,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 20
+   },
+   "example_codes": [
+    "FMCBIRSFXBOBM00076",
+    "FMCBIRSFXBOBM00077",
+    "FMCBIRSFXBOBM00078",
+    "FMCBIRSFXBOBM00079",
+    "FMCBIRSFXBOBM00080"
+   ],
+   "member_tables": [
+    "commercial banks foreign currency interest rate swap outstanding classified by counter parties"
+   ]
+  },
+  {
+   "family_id": "F167",
+   "theme": "interest_rates",
+   "label": "commercial banks foreign currency interest rate swap transactions classified by counter parties",
+   "n_series": 20,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 20
+   },
+   "example_codes": [
+    "FMCBIRSFXBBM00036",
+    "FMCBIRSFXBBM00037",
+    "FMCBIRSFXBBM00038",
+    "FMCBIRSFXBBM00039",
+    "FMCBIRSFXBBM00040"
+   ],
+   "member_tables": [
+    "commercial banks foreign currency interest rate swap transactions classified by counter parties"
+   ]
+  },
+  {
+   "family_id": "F168",
+   "theme": "interest_rates",
+   "label": "commercial banks thai baht interest rate swap outstanding classified by counter parties",
+   "n_series": 20,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 20
+   },
+   "example_codes": [
+    "FMCBIRSTHBOBM00056",
+    "FMCBIRSTHBOBM00057",
+    "FMCBIRSTHBOBM00058",
+    "FMCBIRSTHBOBM00059",
+    "FMCBIRSTHBOBM00060"
+   ],
+   "member_tables": [
+    "commercial banks thai baht interest rate swap outstanding classified by counter parties"
+   ]
+  },
+  {
+   "family_id": "F169",
+   "theme": "interest_rates",
+   "label": "commercial banks thai baht interest rate swap transactions classified by counter parties",
+   "n_series": 20,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 20
+   },
+   "example_codes": [
+    "FMCBIRSTHBBKM00016",
+    "FMCBIRSTHBBKM00017",
+    "FMCBIRSTHBBKM00018",
+    "FMCBIRSTHBBKM00019",
+    "FMCBIRSTHBBKM00020"
+   ],
+   "member_tables": [
+    "commercial banks thai baht interest rate swap transactions classified by counter parties"
+   ]
+  },
+  {
+   "family_id": "F170",
+   "theme": "interest_rates",
+   "label": "interbank cheques clearing for the whole country",
+   "n_series": 18,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 18
+   },
+   "example_codes": [
+    "PSCHM000075",
+    "PSCHM000076",
+    "PSCHM000077",
+    "PSCHM000078",
+    "PSCHM000079"
+   ],
+   "member_tables": [
+    "interbank cheques clearing for the whole country"
+   ]
+  },
+  {
+   "family_id": "F171",
+   "theme": "interest_rates",
+   "label": "interest_rates: assorted small tables",
+   "n_series": 9,
+   "n_tables_merged": 3,
+   "frequencies": {
+    "Quarterly": 4,
+    "Daily": 5
+   },
+   "example_codes": [
+    "FICBIROQ02476",
+    "FICBIROQ02477",
+    "FICBIROQ02478",
+    "FICBIROQ02479",
+    "FMRTTHORAVG1MD00004"
+   ],
+   "member_tables": [
+    "thai overnight repurchase rate (thor) and thor average",
+    "thor index",
+    "weighted average deposit interest rate of commercial banks"
+   ]
+  },
+  {
+   "family_id": "F172",
+   "theme": "labour_market",
+   "label": "labour force survey (new series",
+   "n_series": 684,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 228,
+    "Quarterly": 228,
+    "Annual": 228
+   },
+   "example_codes": [
+    "RLLBFWKNEM00392",
+    "RLLBFWKNEM00393",
+    "RLLBFWKNEM00394",
+    "RLLBFWKNEM00395",
+    "RLLBFWKNEM00396"
+   ],
+   "member_tables": [
+    "labour force survey (new series"
+   ]
+  },
+  {
+   "family_id": "F173",
+   "theme": "labour_market",
+   "label": "average wage classified by industry",
+   "n_series": 600,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 450,
+    "Quarterly": 75,
+    "Annual": 75
+   },
+   "example_codes": [
+    "RLLFSWAGEBKM01383",
+    "RLLFSWAGEBKM01384",
+    "RLLFSWAGEBKM01385",
+    "RLLFSWAGEBKM01386",
+    "RLLFSWAGEBKM01387"
+   ],
+   "member_tables": [
+    "average wage classified by industry"
+   ]
+  },
+  {
+   "family_id": "F174",
+   "theme": "labour_market",
+   "label": "number of employed persons classified by hours worked per week",
+   "n_series": 324,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 324
+   },
+   "example_codes": [
+    "RLLFSWKHRM00834",
+    "RLLFSWKHRM00835",
+    "RLLFSWKHRM00836",
+    "RLLFSWKHRM00837",
+    "RLLFSWKHRM00838"
+   ],
+   "member_tables": [
+    "number of employed persons classified by hours worked per week"
+   ]
+  },
+  {
+   "family_id": "F175",
+   "theme": "labour_market",
+   "label": "number of employed persons classified by level of education attained",
+   "n_series": 42,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 14,
+    "Quarterly": 14,
+    "Annual": 14
+   },
+   "example_codes": [
+    "RLLFSEMPEDM00756",
+    "RLLFSEMPEDM00757",
+    "RLLFSEMPEDM00758",
+    "RLLFSEMPEDM00759",
+    "RLLFSEMPEDM00760"
+   ],
+   "member_tables": [
+    "number of employed persons classified by level of education attained"
+   ]
+  },
+  {
+   "family_id": "F176",
+   "theme": "labour_market",
+   "label": "number of employed persons classified by occupation",
+   "n_series": 30,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 10,
+    "Quarterly": 10,
+    "Annual": 10
+   },
+   "example_codes": [
+    "RLLFSEMPOCM00801",
+    "RLLFSEMPOCM00802",
+    "RLLFSEMPOCM00803",
+    "RLLFSEMPOCM00804",
+    "RLLFSEMPOCM00805"
+   ],
+   "member_tables": [
+    "number of employed persons classified by occupation"
+   ]
+  },
+  {
+   "family_id": "F177",
+   "theme": "labour_market",
+   "label": "number of unemployed persons classified by industry (",
+   "n_series": 27,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 27
+   },
+   "example_codes": [
+    "RLLFSUNEMPM01758",
+    "RLLFSUNEMPM01759",
+    "RLLFSUNEMPM01760",
+    "RLLFSUNEMPM01761",
+    "RLLFSUNEMPM01762"
+   ],
+   "member_tables": [
+    "number of unemployed persons classified by industry ("
+   ]
+  },
+  {
+   "family_id": "F178",
+   "theme": "labour_market",
+   "label": "labour productivity index per employed persons classified by economic activities",
+   "n_series": 23,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 23
+   },
+   "example_codes": [
+    "EILPIPersonQ00514",
+    "EILPIPersonQ00515",
+    "EILPIPersonQ00516",
+    "EILPIPersonQ00517",
+    "EILPIPersonQ00518"
+   ],
+   "member_tables": [
+    "labour productivity index per employed persons classified by economic activities"
+   ]
+  },
+  {
+   "family_id": "F179",
+   "theme": "labour_market",
+   "label": "labour productivity index per hour worked classified by economic activities",
+   "n_series": 23,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 23
+   },
+   "example_codes": [
+    "EILPIHourQ00537",
+    "EILPIHourQ00538",
+    "EILPIHourQ00539",
+    "EILPIHourQ00540",
+    "EILPIHourQ00541"
+   ],
+   "member_tables": [
+    "labour productivity index per hour worked classified by economic activities"
+   ]
+  },
+  {
+   "family_id": "F180",
+   "theme": "labour_market",
+   "label": "number of employed persons classified by work status",
+   "n_series": 21,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 7,
+    "Quarterly": 7,
+    "Annual": 7
+   },
+   "example_codes": [
+    "RLLFSEMPM00734",
+    "RLLFSEMPM00735",
+    "RLLFSEMPM00736",
+    "RLLFSEMPM00737",
+    "RLLFSEMPM00738"
+   ],
+   "member_tables": [
+    "number of employed persons classified by work status"
+   ]
+  },
+  {
+   "family_id": "F181",
+   "theme": "labour_market",
+   "label": "average wage classified by level of education",
+   "n_series": 19,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 19
+   },
+   "example_codes": [
+    "RLLFSWAGEEDQ01800",
+    "RLLFSWAGEEDQ01801",
+    "RLLFSWAGEEDQ01802",
+    "RLLFSWAGEEDQ01803",
+    "RLLFSWAGEEDQ01804"
+   ],
+   "member_tables": [
+    "average wage classified by level of education"
+   ]
+  },
+  {
+   "family_id": "F182",
+   "theme": "labour_market",
+   "label": "labour productivity index per employed persons",
+   "n_series": 19,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 19
+   },
+   "example_codes": [
+    "EILPIPERSONQ00345",
+    "EILPIPERSONQ00346",
+    "EILPIPERSONQ00347",
+    "EILPIPERSONQ00348",
+    "EILPIPERSONQ00349"
+   ],
+   "member_tables": [
+    "labour productivity index per employed persons"
+   ]
+  },
+  {
+   "family_id": "F183",
+   "theme": "labour_market",
+   "label": "labour productivity index per hour worked",
+   "n_series": 19,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 19
+   },
+   "example_codes": [
+    "EILPIHOURQ00364",
+    "EILPIHOURQ00365",
+    "EILPIHOURQ00366",
+    "EILPIHOURQ00367",
+    "EILPIHOURQ00368"
+   ],
+   "member_tables": [
+    "labour productivity index per hour worked"
+   ]
+  },
+  {
+   "family_id": "F184",
+   "theme": "labour_market",
+   "label": "labour cost index (including overtime) classified by economic activities",
+   "n_series": 18,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 18
+   },
+   "example_codes": [
+    "EILPIWAGEOTQ00579",
+    "EILPIWAGEOTQ00580",
+    "EILPIWAGEOTQ00581",
+    "EILPIWAGEOTQ00582",
+    "EILPIWAGEOTQ00583"
+   ],
+   "member_tables": [
+    "labour cost index (including overtime) classified by economic activities"
+   ]
+  },
+  {
+   "family_id": "F185",
+   "theme": "labour_market",
+   "label": "labour cost index (including overtime, bonus and in-kind) classified by economic activities",
+   "n_series": 18,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 18
+   },
+   "example_codes": [
+    "EILPIQ00615",
+    "EILPIQ00616",
+    "EILPIQ00617",
+    "EILPIQ00618",
+    "EILPIQ00619"
+   ],
+   "member_tables": [
+    "labour cost index (including overtime, bonus and in-kind) classified by economic activities"
+   ]
+  },
+  {
+   "family_id": "F186",
+   "theme": "labour_market",
+   "label": "labour cost index (including overtime, bonus and other wage) classified by economic activities",
+   "n_series": 18,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 18
+   },
+   "example_codes": [
+    "EILPIMONEYQ00597",
+    "EILPIMONEYQ00598",
+    "EILPIMONEYQ00599",
+    "EILPIMONEYQ00600",
+    "EILPIMONEYQ00601"
+   ],
+   "member_tables": [
+    "labour cost index (including overtime, bonus and other wage) classified by economic activities"
+   ]
+  },
+  {
+   "family_id": "F187",
+   "theme": "labour_market",
+   "label": "labour cost index (ordinary time wage) classified by economic activities",
+   "n_series": 18,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 18
+   },
+   "example_codes": [
+    "EILPIWAGEQ00561",
+    "EILPIWAGEQ00562",
+    "EILPIWAGEQ00563",
+    "EILPIWAGEQ00564",
+    "EILPIWAGEQ00565"
+   ],
+   "member_tables": [
+    "labour cost index (ordinary time wage) classified by economic activities"
+   ]
+  },
+  {
+   "family_id": "F188",
+   "theme": "labour_market",
+   "label": "number of unemployed persons classified by level of education",
+   "n_series": 14,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 14
+   },
+   "example_codes": [
+    "RLLFSUNEMPEM01786",
+    "RLLFSUNEMPEM01787",
+    "RLLFSUNEMPEM01788",
+    "RLLFSUNEMPEM01789",
+    "RLLFSUNEMPEM01790"
+   ],
+   "member_tables": [
+    "number of unemployed persons classified by level of education"
+   ]
+  },
+  {
+   "family_id": "F189",
+   "theme": "labour_market",
+   "label": "employment indicators",
+   "n_series": 13,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 13
+   },
+   "example_codes": [
+    "EILFSM00138",
+    "EILFSM00139",
+    "EILFSM00140",
+    "EILFSM00141",
+    "EILFSM00142"
+   ],
+   "member_tables": [
+    "employment indicators"
+   ]
+  },
+  {
+   "family_id": "F190",
+   "theme": "labour_market",
+   "label": "labour cost index (including overtime)",
+   "n_series": 13,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 13
+   },
+   "example_codes": [
+    "EILPIWAGEOTQ00468",
+    "EILPIWAGEOTQ00469",
+    "EILPIWAGEOTQ00470",
+    "EILPIWAGEOTQ00471",
+    "EILPIWAGEOTQ00472"
+   ],
+   "member_tables": [
+    "labour cost index (including overtime)"
+   ]
+  },
+  {
+   "family_id": "F191",
+   "theme": "labour_market",
+   "label": "labour cost index (including overtime, bonus and other wage)",
+   "n_series": 13,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 13
+   },
+   "example_codes": [
+    "EILPIMONEYQ00481",
+    "EILPIMONEYQ00482",
+    "EILPIMONEYQ00483",
+    "EILPIMONEYQ00484",
+    "EILPIMONEYQ00485"
+   ],
+   "member_tables": [
+    "labour cost index (including overtime, bonus and other wage)"
+   ]
+  },
+  {
+   "family_id": "F192",
+   "theme": "labour_market",
+   "label": "labour cost index (including overtime, bonus and others)",
+   "n_series": 13,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 13
+   },
+   "example_codes": [
+    "EILPIQ00494",
+    "EILPIQ00495",
+    "EILPIQ00496",
+    "EILPIQ00497",
+    "EILPIQ00498"
+   ],
+   "member_tables": [
+    "labour cost index (including overtime, bonus and others)"
+   ]
+  },
+  {
+   "family_id": "F193",
+   "theme": "labour_market",
+   "label": "labour cost index (ordinary time wage)",
+   "n_series": 13,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 13
+   },
+   "example_codes": [
+    "EILPIWAGEQ00455",
+    "EILPIWAGEQ00456",
+    "EILPIWAGEQ00457",
+    "EILPIWAGEQ00458",
+    "EILPIWAGEQ00459"
+   ],
+   "member_tables": [
+    "labour cost index (ordinary time wage)"
+   ]
+  },
+  {
+   "family_id": "F194",
+   "theme": "labour_market",
+   "label": "average wage classified by occupation",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 10
+   },
+   "example_codes": [
+    "RLLFSWAGEOCQ01820",
+    "RLLFSWAGEOCQ01821",
+    "RLLFSWAGEOCQ01822",
+    "RLLFSWAGEOCQ01823",
+    "RLLFSWAGEOCQ01824"
+   ],
+   "member_tables": [
+    "average wage classified by occupation"
+   ]
+  },
+  {
+   "family_id": "F195",
+   "theme": "labour_market",
+   "label": "labour_market: assorted small tables",
+   "n_series": 9,
+   "n_tables_merged": 2,
+   "frequencies": {
+    "Quarterly": 9
+   },
+   "example_codes": [
+    "EIULCIQ00383",
+    "EIULCIQ00560",
+    "RLLFSUNEMPDQ01839",
+    "RLLFSUNEMPDQ01840",
+    "RLLFSUNEMPDQ01841"
+   ],
+   "member_tables": [
+    "number of unemployed persons, ever worked classified by the duration of unemployment",
+    "unit labour cost index"
+   ]
+  },
+  {
+   "family_id": "F196",
+   "theme": "labour_market",
+   "label": "number of unemployed persons, ever worked classified by the reason for leaving a job",
+   "n_series": 8,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 8
+   },
+   "example_codes": [
+    "RLLFSUNEMPRQ01830",
+    "RLLFSUNEMPRQ01831",
+    "RLLFSUNEMPRQ01832",
+    "RLLFSUNEMPRQ01833",
+    "RLLFSUNEMPRQ01834"
+   ],
+   "member_tables": [
+    "number of unemployed persons, ever worked classified by the reason for leaving a job"
+   ]
+  },
+  {
+   "family_id": "F197",
+   "theme": "monetary_aggregates",
+   "label": "other depository corporations survey",
+   "n_series": 96,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 96
+   },
+   "example_codes": [
+    "ECMFODCSM000052",
+    "ECMFODCSM000053",
+    "ECMFODCSM000054",
+    "ECMFODCSM000055",
+    "ECMFODCSM000056"
+   ],
+   "member_tables": [
+    "other depository corporations survey"
+   ]
+  },
+  {
+   "family_id": "F198",
+   "theme": "monetary_aggregates",
+   "label": "depository corporations survey",
+   "n_series": 83,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 83
+   },
+   "example_codes": [
+    "ECMFBOT0M000015",
+    "ECMFBOT0M000024",
+    "ECMFBOT0M000025",
+    "ECMFBOT0M000222",
+    "ECMFDC00M000065"
+   ],
+   "member_tables": [
+    "depository corporations survey"
+   ]
+  },
+  {
+   "family_id": "F199",
+   "theme": "monetary_aggregates",
+   "label": "monetary aggregates and components",
+   "n_series": 33,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 33
+   },
+   "example_codes": [
+    "MFDC00BM00M00091",
+    "MFDC00BM00M00092",
+    "MFDC00BM00M00093",
+    "MFDC00BM00M00094",
+    "MFDC00BM00M00095"
+   ],
+   "member_tables": [
+    "monetary aggregates and components"
+   ]
+  },
+  {
+   "family_id": "F200",
+   "theme": "monetary_aggregates",
+   "label": "currency in circulation",
+   "n_series": 15,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 15
+   },
+   "example_codes": [
+    "MFDC00CURRM00907",
+    "MFDC00CURRM00908",
+    "MFDC00CURRM00909",
+    "MFDC00CURRM00910",
+    "MFDC00CURRM00911"
+   ],
+   "member_tables": [
+    "currency in circulation"
+   ]
+  },
+  {
+   "family_id": "F201",
+   "theme": "national_accounts",
+   "label": "thailands macro economic indicators",
+   "n_series": 50,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Annual": 50
+   },
+   "example_codes": [
+    "EIMACROY00217",
+    "EIMACROY00218",
+    "EIMACROY00219",
+    "EIMACROY00220",
+    "EIMACROY00221"
+   ],
+   "member_tables": [
+    "thailands macro economic indicators"
+   ]
+  },
+  {
+   "family_id": "F202",
+   "theme": "other",
+   "label": "other: assorted small tables",
+   "n_series": 29,
+   "n_tables_merged": 8,
+   "frequencies": {
+    "Monthly": 27,
+    "Daily": 2
+   },
+   "example_codes": [
+    "FICBSUPNFRM03531",
+    "FICBSUPNFRM03532",
+    "FICBSUPNFRM03533",
+    "FICBSUPNFRM03534",
+    "FMRTENDLIQBORD00002"
+   ],
+   "member_tables": [
+    "end-of-day liquidity adjustment window",
+    "marine products in the southern region",
+    "nano finance under supervision",
+    "number of eftpos terminals",
+    "number of plastic cards",
+    "outstanding of financial assets and liabilities of the government",
+    "service indicators of the northern region",
+    "service indicators of the southern region"
+   ]
+  },
+  {
+   "family_id": "F203",
+   "theme": "payment_systems",
+   "label": "payment_systems: assorted small tables",
+   "n_series": 34,
+   "n_tables_merged": 5,
+   "frequencies": {
+    "Monthly": 34
+   },
+   "example_codes": [
+    "PSPTFCTHM00130",
+    "PSPTFCTHM00131",
+    "PSPTFCTHM00132",
+    "PSPTFCTHM00133",
+    "PSPTFCTHM00134"
+   ],
+   "member_tables": [
+    "total cheque and returned cheque recorded at clearing houses in the northern region",
+    "total cheque and returned cheque recorded at clearing houses in the southern region",
+    "use of payment cards via eftpos and atm",
+    "value of bill payment",
+    "volume of bill payment"
+   ]
+  },
+  {
+   "family_id": "F204",
+   "theme": "payment_systems",
+   "label": "value of payment transactions processed through payment systems and channels",
+   "n_series": 21,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 21
+   },
+   "example_codes": [
+    "PSPTFCTHM00082",
+    "PSPTFCTHM00083",
+    "PSPTFCTHM00084",
+    "PSPTFCTHM00085",
+    "PSPTFCTHM00086"
+   ],
+   "member_tables": [
+    "value of payment transactions processed through payment systems and channels"
+   ]
+  },
+  {
+   "family_id": "F205",
+   "theme": "payment_systems",
+   "label": "volume of payment transactions processed through payment systems and channels",
+   "n_series": 21,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 21
+   },
+   "example_codes": [
+    "PSPTFCTHM00061",
+    "PSPTFCTHM00062",
+    "PSPTFCTHM00063",
+    "PSPTFCTHM00064",
+    "PSPTFCTHM00065"
+   ],
+   "member_tables": [
+    "volume of payment transactions processed through payment systems and channels"
+   ]
+  },
+  {
+   "family_id": "F206",
+   "theme": "payment_systems",
+   "label": "funds transfer classified by transaction type",
+   "n_series": 20,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 20
+   },
+   "example_codes": [
+    "PSBFM000001",
+    "PSBFM000002",
+    "PSBFM000003",
+    "PSBFM000004",
+    "PSBFM000005"
+   ],
+   "member_tables": [
+    "funds transfer classified by transaction type"
+   ]
+  },
+  {
+   "family_id": "F207",
+   "theme": "payment_systems",
+   "label": "retail transactions classified by service types",
+   "n_series": 20,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 20
+   },
+   "example_codes": [
+    "PSRFM000001",
+    "PSRFM000002",
+    "PSRFM000003",
+    "PSRFM000004",
+    "PSRFM000005"
+   ],
+   "member_tables": [
+    "retail transactions classified by service types"
+   ]
+  },
+  {
+   "family_id": "F208",
+   "theme": "payment_systems",
+   "label": "volume and value of intra-provincial cheque in bangkok and vicinity classified by value",
+   "n_series": 20,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 20
+   },
+   "example_codes": [
+    "PSCHM000019",
+    "PSCHM000020",
+    "PSCHM000021",
+    "PSCHM000022",
+    "PSCHM000023"
+   ],
+   "member_tables": [
+    "volume and value of intra-provincial cheque in bangkok and vicinity classified by value"
+   ]
+  },
+  {
+   "family_id": "F209",
+   "theme": "payment_systems",
+   "label": "volume and value of inter-provincial cheque",
+   "n_series": 18,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 18
+   },
+   "example_codes": [
+    "PSCHM000057",
+    "PSCHM000058",
+    "PSCHM000059",
+    "PSCHM000060",
+    "PSCHM000061"
+   ],
+   "member_tables": [
+    "volume and value of inter-provincial cheque"
+   ]
+  },
+  {
+   "family_id": "F210",
+   "theme": "payment_systems",
+   "label": "volume and value of intra-provincial cheque in bangkok and vicinity",
+   "n_series": 18,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 18
+   },
+   "example_codes": [
+    "PSCHM000001",
+    "PSCHM000002",
+    "PSCHM000003",
+    "PSCHM000004",
+    "PSCHM000005"
+   ],
+   "member_tables": [
+    "volume and value of intra-provincial cheque in bangkok and vicinity"
+   ]
+  },
+  {
+   "family_id": "F211",
+   "theme": "payment_systems",
+   "label": "volume and value of intra-provincial cheque in regional area",
+   "n_series": 18,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 18
+   },
+   "example_codes": [
+    "PSCHM000039",
+    "PSCHM000040",
+    "PSCHM000041",
+    "PSCHM000042",
+    "PSCHM000043"
+   ],
+   "member_tables": [
+    "volume and value of intra-provincial cheque in regional area"
+   ]
+  },
+  {
+   "family_id": "F212",
+   "theme": "payment_systems",
+   "label": "foreign payment cards and e-money spent in thailand",
+   "n_series": 16,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 16
+   },
+   "example_codes": [
+    "PSPTFCTHM00001",
+    "PSPTFCTHM00002",
+    "PSPTFCTHM00003",
+    "PSPTFCTHM00004",
+    "PSPTFCTHM00005"
+   ],
+   "member_tables": [
+    "foreign payment cards and e-money spent in thailand"
+   ]
+  },
+  {
+   "family_id": "F213",
+   "theme": "payment_systems",
+   "label": "funds transfer classified by business type",
+   "n_series": 16,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 16
+   },
+   "example_codes": [
+    "PSBFM000029",
+    "PSBFM000030",
+    "PSBFM000031",
+    "PSBFM000032",
+    "PSBFM000033"
+   ],
+   "member_tables": [
+    "funds transfer classified by business type"
+   ]
+  },
+  {
+   "family_id": "F214",
+   "theme": "payment_systems",
+   "label": "use of mobile banking and internet banking",
+   "n_series": 16,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 16
+   },
+   "example_codes": [
+    "PSPTFCTHM00137",
+    "PSPTFCTHM00138",
+    "PSPTFCTHM00139",
+    "PSPTFCTHM00141",
+    "PSPTFCTHM00142"
+   ],
+   "member_tables": [
+    "use of mobile banking and internet banking"
+   ]
+  },
+  {
+   "family_id": "F215",
+   "theme": "payment_systems",
+   "label": "value of e-payment under the royal decree regulating on electronic payment services b.e. 2551 (2008)",
+   "n_series": 16,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 16
+   },
+   "example_codes": [
+    "PSPTFCTHM00171",
+    "PSPTFCTHM00172",
+    "PSPTFCTHM00173",
+    "PSPTFCTHM00174",
+    "PSPTFCTHM00175"
+   ],
+   "member_tables": [
+    "value of e-payment under the royal decree regulating on electronic payment services b.e. 2551 (2008)"
+   ]
+  },
+  {
+   "family_id": "F216",
+   "theme": "payment_systems",
+   "label": "volume of e-payment under the royal decree regulating on electronic payment services b.e. 2551 (2008)",
+   "n_series": 16,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 16
+   },
+   "example_codes": [
+    "PSPTFCTHM00153",
+    "PSPTFCTHM00154",
+    "PSPTFCTHM00155",
+    "PSPTFCTHM00156",
+    "PSPTFCTHM00157"
+   ],
+   "member_tables": [
+    "volume of e-payment under the royal decree regulating on electronic payment services b.e. 2551 (2008)"
+   ]
+  },
+  {
+   "family_id": "F217",
+   "theme": "payment_systems",
+   "label": "thai payment cards spent aboard",
+   "n_series": 14,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 14
+   },
+   "example_codes": [
+    "PSPTTCABM00017",
+    "PSPTTCABM00018",
+    "PSPTTCABM00019",
+    "PSPTTCABM00020",
+    "PSPTTCABM00021"
+   ],
+   "member_tables": [
+    "thai payment cards spent aboard"
+   ]
+  },
+  {
+   "family_id": "F218",
+   "theme": "payment_systems",
+   "label": "value of usage of plastic cards for payment",
+   "n_series": 11,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 11
+   },
+   "example_codes": [
+    "PSPTFCTHM00114",
+    "PSPTFCTHM00115",
+    "PSPTFCTHM00116",
+    "PSPTFCTHM00117",
+    "PSPTFCTHM00118"
+   ],
+   "member_tables": [
+    "value of usage of plastic cards for payment"
+   ]
+  },
+  {
+   "family_id": "F219",
+   "theme": "payment_systems",
+   "label": "volume of usage of plastic cards for payment",
+   "n_series": 11,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 11
+   },
+   "example_codes": [
+    "PSPTFCTHM00103",
+    "PSPTFCTHM00104",
+    "PSPTFCTHM00105",
+    "PSPTFCTHM00106",
+    "PSPTFCTHM00107"
+   ],
+   "member_tables": [
+    "volume of usage of plastic cards for payment"
+   ]
+  },
+  {
+   "family_id": "F220",
+   "theme": "payment_systems",
+   "label": "funds transfer classified by amount range",
+   "n_series": 10,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 10
+   },
+   "example_codes": [
+    "PSBFM000053",
+    "PSBFM000054",
+    "PSBFM000055",
+    "PSBFM000056",
+    "PSBFM000057"
+   ],
+   "member_tables": [
+    "funds transfer classified by amount range"
+   ]
+  },
+  {
+   "family_id": "F221",
+   "theme": "payment_systems",
+   "label": "use of e-money",
+   "n_series": 9,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 9
+   },
+   "example_codes": [
+    "PSPTFCTHM00207",
+    "PSPTFCTHM00208",
+    "PSPTFCTHM00209",
+    "PSPTFCTHM00211",
+    "PSPTFCTHM00212"
+   ],
+   "member_tables": [
+    "use of e-money"
+   ]
+  },
+  {
+   "family_id": "F222",
+   "theme": "payment_systems",
+   "label": "bill payment at bank and non-bank counters",
+   "n_series": 8,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 8
+   },
+   "example_codes": [
+    "PSPTFCTHM00144",
+    "PSPTFCTHM00145",
+    "PSPTFCTHM00146",
+    "PSPTFCTHM00147",
+    "PSPTFCTHM00148"
+   ],
+   "member_tables": [
+    "bill payment at bank and non-bank counters"
+   ]
+  },
+  {
+   "family_id": "F223",
+   "theme": "payment_systems",
+   "label": "funds transfer classified by sending institution",
+   "n_series": 8,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 8
+   },
+   "example_codes": [
+    "PSBFM000021",
+    "PSBFM000022",
+    "PSBFM000023",
+    "PSBFM000024",
+    "PSBFM000025"
+   ],
+   "member_tables": [
+    "funds transfer classified by sending institution"
+   ]
+  },
+  {
+   "family_id": "F224",
+   "theme": "payment_systems",
+   "label": "funds transfer classified by settled time",
+   "n_series": 8,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 8
+   },
+   "example_codes": [
+    "PSBFM000045",
+    "PSBFM000046",
+    "PSBFM000047",
+    "PSBFM000048",
+    "PSBFM000049"
+   ],
+   "member_tables": [
+    "funds transfer classified by settled time"
+   ]
+  },
+  {
+   "family_id": "F225",
+   "theme": "payment_systems",
+   "label": "total cheque and returned cheque recorded at clearing houses in the northeastern region",
+   "n_series": 8,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 8
+   },
+   "example_codes": [
+    "RGNECHQM00001",
+    "RGNECHQM00002",
+    "RGNECHQM00003",
+    "RGNECHQM00004",
+    "RGNECHQM00005"
+   ],
+   "member_tables": [
+    "total cheque and returned cheque recorded at clearing houses in the northeastern region"
+   ]
+  },
+  {
+   "family_id": "F226",
+   "theme": "portfolio_flows",
+   "label": "portfolio investment classified by country",
+   "n_series": 136,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 136
+   },
+   "example_codes": [
+    "XTPORTCO00Q02780",
+    "XTPORTCO00Q02781",
+    "XTPORTCO00Q02782",
+    "XTPORTCO00Q02783",
+    "XTPORTCO00Q02784"
+   ],
+   "member_tables": [
+    "portfolio investment classified by country"
+   ]
+  },
+  {
+   "family_id": "F227",
+   "theme": "portfolio_flows",
+   "label": "mutual funds portfolio investment position abroad classified by country",
+   "n_series": 35,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 35
+   },
+   "example_codes": [
+    "FMPIMFOSASEANM00001",
+    "FMPIMFOSATM00013",
+    "FMPIMFOSAUM00023",
+    "FMPIMFOSBNM00002",
+    "FMPIMFOSBRM00014"
+   ],
+   "member_tables": [
+    "mutual funds portfolio investment position abroad classified by country"
+   ]
+  },
+  {
+   "family_id": "F228",
+   "theme": "portfolio_flows",
+   "label": "foreign portfolio investment position classified by country",
+   "n_series": 33,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 33
+   },
+   "example_codes": [
+    "XTFPISCO00Q03020",
+    "XTFPISCO00Q03021",
+    "XTFPISCO00Q03022",
+    "XTFPISCO00Q03023",
+    "XTFPISCO00Q03024"
+   ],
+   "member_tables": [
+    "foreign portfolio investment position classified by country"
+   ]
+  },
+  {
+   "family_id": "F229",
+   "theme": "portfolio_flows",
+   "label": "thai portfolio investment position abroad classified by country",
+   "n_series": 33,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 33
+   },
+   "example_codes": [
+    "XTTPISCO00Q03053",
+    "XTTPISCO00Q03054",
+    "XTTPISCO00Q03055",
+    "XTTPISCO00Q03056",
+    "XTTPISCO00Q03057"
+   ],
+   "member_tables": [
+    "thai portfolio investment position abroad classified by country"
+   ]
+  },
+  {
+   "family_id": "F230",
+   "theme": "prices",
+   "label": "residential property price index",
+   "n_series": 78,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Semi-annual": 17,
+    "Monthly": 27,
+    "Quarterly": 17,
+    "Annual": 17
+   },
+   "example_codes": [
+    "EIRPPIH00089",
+    "EIRPPIH00090",
+    "EIRPPIH00091",
+    "EIRPPIH00092",
+    "EIRPPIH00093"
+   ],
+   "member_tables": [
+    "residential property price index"
+   ]
+  },
+  {
+   "family_id": "F231",
+   "theme": "prices",
+   "label": "consumer price index of the northeastern region",
+   "n_series": 28,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 28
+   },
+   "example_codes": [
+    "RGNECPIM00043",
+    "RGNECPIM00044",
+    "RGNECPIM00045",
+    "RGNECPIM00046",
+    "RGNECPIM00047"
+   ],
+   "member_tables": [
+    "consumer price index of the northeastern region"
+   ]
+  },
+  {
+   "family_id": "F232",
+   "theme": "prices",
+   "label": "consumer price index of the northern region",
+   "n_series": 28,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 28
+   },
+   "example_codes": [
+    "RGNRCPIM00090",
+    "RGNRCPIM00091",
+    "RGNRCPIM00092",
+    "RGNRCPIM00093",
+    "RGNRCPIM00094"
+   ],
+   "member_tables": [
+    "consumer price index of the northern region"
+   ]
+  },
+  {
+   "family_id": "F233",
+   "theme": "prices",
+   "label": "consumer price index of the southern region",
+   "n_series": 28,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 28
+   },
+   "example_codes": [
+    "RGSRCPIM00198",
+    "RGSRCPIM00199",
+    "RGSRCPIM00200",
+    "RGSRCPIM00201",
+    "RGSRCPIM00202"
+   ],
+   "member_tables": [
+    "consumer price index of the southern region"
+   ]
+  },
+  {
+   "family_id": "F234",
+   "theme": "prices",
+   "label": "residential property price index and land price index",
+   "n_series": 16,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 16
+   },
+   "example_codes": [
+    "EIRPPIM00073",
+    "EIRPPIM00074",
+    "EIRPPIM00075",
+    "EIRPPIM00076",
+    "EIRPPIM00077"
+   ],
+   "member_tables": [
+    "residential property price index and land price index"
+   ]
+  },
+  {
+   "family_id": "F235",
+   "theme": "prices",
+   "label": "prices: assorted small tables",
+   "n_series": 9,
+   "n_tables_merged": 2,
+   "frequencies": {
+    "Monthly": 9
+   },
+   "example_codes": [
+    "EIUVPIM00633",
+    "EIUVPIM00634",
+    "EIUVPIM00635",
+    "RGNRPRICEM00121",
+    "RGNRPRICEM00122"
+   ],
+   "member_tables": [
+    "agricultural production index and agricultural price index of the northern region",
+    "used vehicle price index"
+   ]
+  },
+  {
+   "family_id": "F236",
+   "theme": "property",
+   "label": "real estate loan report",
+   "n_series": 90,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Semi-annual": 45,
+    "Monthly": 45
+   },
+   "example_codes": [
+    "FICBARS03797",
+    "FICBARS03798",
+    "FICBARS03799",
+    "FICBARS03800",
+    "FICBARS03801"
+   ],
+   "member_tables": [
+    "real estate loan report"
+   ]
+  },
+  {
+   "family_id": "F237",
+   "theme": "property",
+   "label": "property indicators",
+   "n_series": 67,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 67
+   },
+   "example_codes": [
+    "ECEIPROPM00138",
+    "ECEIPROPM00139",
+    "ECEIPROPM00140",
+    "ECEIPROPM00141",
+    "ECEIPROPM00142"
+   ],
+   "member_tables": [
+    "property indicators"
+   ]
+  },
+  {
+   "family_id": "F238",
+   "theme": "property",
+   "label": "property indicators of the southern region",
+   "n_series": 14,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 14
+   },
+   "example_codes": [
+    "RGSRPROPM00042",
+    "RGSRPROPM00043",
+    "RGSRPROPM00044",
+    "RGSRPROPM00045",
+    "RGSRPROPM00046"
+   ],
+   "member_tables": [
+    "property indicators of the southern region"
+   ]
+  },
+  {
+   "family_id": "F239",
+   "theme": "sectoral_balance_sheets",
+   "label": "commercial banks sectoral balance sheet",
+   "n_series": 426,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 426
+   },
+   "example_codes": [
+    "ECMFCBS0M000589",
+    "ECMFCBS0M000590",
+    "ECMFCBS0M000591",
+    "ECMFCBS0M000592",
+    "ECMFCBS0M000593"
+   ],
+   "member_tables": [
+    "commercial banks sectoral balance sheet"
+   ]
+  },
+  {
+   "family_id": "F240",
+   "theme": "sectoral_balance_sheets",
+   "label": "other depository corporations sectoral balance sheet",
+   "n_series": 375,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 375
+   },
+   "example_codes": [
+    "ECMFODCSM000447",
+    "ECMFODCSM000448",
+    "ECMFODCSM000451",
+    "ECMFODCSM000452",
+    "ECMFODCSM000453"
+   ],
+   "member_tables": [
+    "other depository corporations sectoral balance sheet"
+   ]
+  },
+  {
+   "family_id": "F241",
+   "theme": "sectoral_balance_sheets",
+   "label": "depository specialized financial institutions sectoral balance sheet",
+   "n_series": 139,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 139
+   },
+   "example_codes": [
+    "MFDSFIASSTM00589",
+    "MFDSFIASSTM00590",
+    "MFDSFIASSTM00591",
+    "MFDSFIASSTM00592",
+    "MFDSFIASSTM00593"
+   ],
+   "member_tables": [
+    "depository specialized financial institutions sectoral balance sheet"
+   ]
+  },
+  {
+   "family_id": "F242",
+   "theme": "sectoral_balance_sheets",
+   "label": "other financial corporations sectoral balance sheet",
+   "n_series": 101,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 101
+   },
+   "example_codes": [
+    "MFOFCSASSTQ00728",
+    "MFOFCSASSTQ00729",
+    "MFOFCSASSTQ00730",
+    "MFOFCSASSTQ00731",
+    "MFOFCSASSTQ00732"
+   ],
+   "member_tables": [
+    "other financial corporations sectoral balance sheet"
+   ]
+  },
+  {
+   "family_id": "F243",
+   "theme": "sectoral_balance_sheets",
+   "label": "financial corporations survey",
+   "n_series": 42,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 42
+   },
+   "example_codes": [
+    "ECMFFC00Q000166",
+    "ECMFFC00Q000167",
+    "ECMFFC00Q000168",
+    "ECMFFC00Q000169",
+    "ECMFFC00Q000170"
+   ],
+   "member_tables": [
+    "financial corporations survey"
+   ]
+  },
+  {
+   "family_id": "F244",
+   "theme": "sectoral_balance_sheets",
+   "label": "main assets and liabilities of depository specialized financial institutions",
+   "n_series": 24,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 24
+   },
+   "example_codes": [
+    "MFDSFIASSTM00863",
+    "MFDSFIASSTM00864",
+    "MFDSFIASSTM00865",
+    "MFDSFIASSTM00866",
+    "MFDSFIASSTM00867"
+   ],
+   "member_tables": [
+    "main assets and liabilities of depository specialized financial institutions"
+   ]
+  },
+  {
+   "family_id": "F245",
+   "theme": "sectoral_balance_sheets",
+   "label": "other financial corporations survey",
+   "n_series": 22,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Quarterly": 22
+   },
+   "example_codes": [
+    "MFOFCSSV00Q00124",
+    "MFOFCSSV00Q00125",
+    "MFOFCSSV00Q00126",
+    "MFOFCSSV00Q00127",
+    "MFOFCSSV00Q00128"
+   ],
+   "member_tables": [
+    "other financial corporations survey"
+   ]
+  },
+  {
+   "family_id": "F246",
+   "theme": "sentiment_surveys",
+   "label": "business sentiment index by components",
+   "n_series": 14,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 14
+   },
+   "example_codes": [
+    "EIBSIM00057",
+    "EIBSIM00058",
+    "EIBSIM00059",
+    "EIBSIM00060",
+    "EIBSIM00061"
+   ],
+   "member_tables": [
+    "business sentiment index by components"
+   ]
+  },
+  {
+   "family_id": "F247",
+   "theme": "sentiment_surveys",
+   "label": "other business sentiment indices",
+   "n_series": 12,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 12
+   },
+   "example_codes": [
+    "EIBSIOTHM00443",
+    "EIBSIOTHM00444",
+    "EIBSIOTHM00445",
+    "EIBSIOTHM00446",
+    "EIBSIOTHM00447"
+   ],
+   "member_tables": [
+    "other business sentiment indices"
+   ]
+  },
+  {
+   "family_id": "F248",
+   "theme": "sentiment_surveys",
+   "label": "leading economic index and components (seasonally adjusted)",
+   "n_series": 9,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 9
+   },
+   "example_codes": [
+    "EILEIM00007",
+    "EILEIM00008",
+    "EILEIM00009",
+    "EILEIM00010",
+    "EILEIM00011"
+   ],
+   "member_tables": [
+    "leading economic index and components (seasonally adjusted)"
+   ]
+  },
+  {
+   "family_id": "F249",
+   "theme": "sentiment_surveys",
+   "label": "sentiment_surveys: assorted small tables",
+   "n_series": 6,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 6
+   },
+   "example_codes": [
+    "EICEIM00001",
+    "EICEIM00002",
+    "EICEIM00003",
+    "EICEIM00004",
+    "EICEIM00005"
+   ],
+   "member_tables": [
+    "coincident economic index and components (seasonally adjusted)"
+   ]
+  },
+  {
+   "family_id": "F250",
+   "theme": "tourism",
+   "label": "tourism indicators",
+   "n_series": 78,
+   "n_tables_merged": 1,
+   "frequencies": {
+    "Monthly": 26,
+    "Quarterly": 26,
+    "Annual": 26
+   },
+   "example_codes": [
+    "EITOURISTM00267",
+    "EITOURISTM00268",
+    "EITOURISTM00269",
+    "EITOURISTM00270",
+    "EITOURISTM00271"
+   ],
+   "member_tables": [
+    "tourism indicators"
+   ]
+  }
+ ]
+}

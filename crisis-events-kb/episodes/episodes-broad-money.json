@@ -1,0 +1,118 @@
+{
+ "_generated_from": {
+  "script": "spike_detect.py",
+  "config": "detect_config.json (frozen)",
+  "series": "thailand_broad_money_regimes_monthly.csv:real_broad_money_yoy_pct"
+ },
+ "config_echo": {
+  "window": 24,
+  "k": 2.0,
+  "min_separation": 3,
+  "min_magnitude": 2.0,
+  "min_length": 2,
+  "rule": "global_mad"
+ },
+ "episodes": [
+  {
+   "episode": {
+    "start": "2008-05",
+    "peak": "2008-07",
+    "end": "2008-08",
+    "direction": "down",
+    "magnitude_pp": 9.67,
+    "yoy_path_summary": {
+     "yoy_at_start": -2.94,
+     "yoy_at_peak": -5.54,
+     "yoy_at_end": -1.64,
+     "months": 4
+    }
+   },
+   "linked_crises": [
+    "gfc_2008"
+   ],
+   "link_note": "H1-2008 real-money contraction phase (oil/CPI spike crushing real balances) within the GFC crisis phase",
+   "case": "crisis_spike"
+  },
+  {
+   "episode": {
+    "start": "2009-01",
+    "peak": "2009-06",
+    "end": "2009-07",
+    "direction": "up",
+    "magnitude_pp": 9.4,
+    "yoy_path_summary": {
+     "yoy_at_start": 9.76,
+     "yoy_at_peak": 13.53,
+     "yoy_at_end": 12.89,
+     "months": 7
+    }
+   },
+   "linked_crises": [
+    "gfc_2008"
+   ],
+   "link_note": "post-Lehman surge phase (deposit flight to safety + BOT cuts + disinflation) within the GFC crisis phase",
+   "case": "crisis_spike"
+  },
+  {
+   "episode": {
+    "start": "2011-02",
+    "peak": "2011-07",
+    "end": "2012-02",
+    "direction": "up",
+    "magnitude_pp": 8.42,
+    "yoy_path_summary": {
+     "yoy_at_start": 10.87,
+     "yoy_at_peak": 12.55,
+     "yoy_at_end": 10.18,
+     "months": 13
+    }
+   },
+   "linked_crises": [
+    "floods_depositshift_2011"
+   ],
+   "link_note": "deposit-shift boom running BEFORE and through the Oct-Dec 2011 floods; spike precedes the flood trigger (registry has no crisis_pre phase by user design)",
+   "case": "crisis_spike"
+  },
+  {
+   "episode": {
+    "start": "2020-04",
+    "peak": "2020-05",
+    "end": "2021-02",
+    "direction": "up",
+    "magnitude_pp": 10.32,
+    "yoy_path_summary": {
+     "yoy_at_start": 12.66,
+     "yoy_at_peak": 14.45,
+     "yoy_at_end": 11.27,
+     "months": 11
+    }
+   },
+   "linked_crises": [
+    "covid_2020"
+   ],
+   "link_note": "lockdown-era precautionary deposit surge + transfers, matching the covid crisis phase almost exactly",
+   "case": "crisis_spike"
+  },
+  {
+   "episode": {
+    "start": "2022-07",
+    "peak": "2022-08",
+    "end": "2023-01",
+    "direction": "down",
+    "magnitude_pp": 6.42,
+    "yoy_path_summary": {
+     "yoy_at_start": -1.89,
+     "yoy_at_peak": -2.29,
+     "yoy_at_end": -1.54,
+     "months": 7
+    }
+   },
+   "linked_crises": [
+    "inflation_stall_2022"
+   ],
+   "link_note": "real contraction at the CPI peak (denominator effect + credit stall), core of the crisis phase",
+   "case": "crisis_spike"
+  }
+ ],
+ "crises_without_episode": []
+}

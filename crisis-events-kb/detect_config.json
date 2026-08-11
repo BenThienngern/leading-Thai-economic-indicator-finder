@@ -1,0 +1,12 @@
+{
+  "_frozen": true,
+  "_approved_by": "user (calibration plot reviewed, approved 2026-07-10)",
+  "_note": "FROZEN Phase B3 calibration. Run-time agents must NOT modify. Recalibrate only on explicit user request (e.g. after switching Y). Band on the calibration series: median 4.13 ± 2.0*MAD(2.79*1.4826 scale) = [-1.5, 9.7] YoY pp; rule recomputes the band from whatever series it is given.",
+  "_calibration_series": "thailand_broad_money_regimes_monthly.csv, real_broad_money_yoy_pct (REAL broad money, user convention)",
+  "rule": "global_mad",
+  "k": 2.0,
+  "window": 24,
+  "min_separation": 3,
+  "min_magnitude": 2.0,
+  "min_length": 2
+}

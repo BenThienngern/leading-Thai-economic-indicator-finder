@@ -1,0 +1,152 @@
+{
+ "_note": "macro_window spans the user's phase rows (crisis_pre+crisis+recovery), preserved verbatim in phases[]. Windows are context, not the unit of analysis. Y basis: REAL broad money (CPI-deflated), user's convention.",
+ "_source": "thailand_broad_money_regime_periods.csv + thailand_broad_money_regimes_monthly.csv (user, 2026-07)",
+ "crises": [
+  {
+   "crisis_id": "gfc_2008",
+   "name": "Global Financial Crisis",
+   "macro_window": {
+    "start": "2007-08",
+    "end": "2010-09"
+   },
+   "phases": [
+    {
+     "start": "2007-08",
+     "end": "2007-12",
+     "category": "crisis_pre",
+     "rationale": "Global funding stress from Aug-07 (BNP freeze); real broad money still in band"
+    },
+    {
+     "start": "2008-01",
+     "end": "2009-09",
+     "category": "crisis",
+     "rationale": "Two-phase move: real contraction to -5.5% (oil/CPI spike H1-08), then post-Lehman surge to +13.5% (deposit flight + deflation, BOT cuts)"
+    },
+    {
+     "start": "2009-10",
+     "end": "2010-09",
+     "category": "recovery",
+     "rationale": "Surge unwinds: 6.4% -> ~1% -> back toward band"
+    }
+   ],
+   "trigger": null,
+   "transmission_channels": [],
+   "how_thai_markets_moved": null,
+   "sources": [],
+   "notes": "trigger/channels/markets filled in Phase B2 (research pass)"
+  },
+  {
+   "crisis_id": "floods_depositshift_2011",
+   "name": "Deposit-shift boom + Great Floods",
+   "macro_window": {
+    "start": "2010-10",
+    "end": "2015-12"
+   },
+   "phases": [
+    {
+     "start": "2010-10",
+     "end": "2012-12",
+     "category": "crisis",
+     "rationale": "QE inflows, deposit-insurance cap cut (Aug-11), floods (Oct-Dec-11) + flood loans/stimulus; growth 7-12.5%, no pre phase - money moved before the flood event"
+    },
+    {
+     "start": "2013-01",
+     "end": "2015-12",
+     "category": "recovery",
+     "rationale": "Boom unwinds 6% -> ~2% (political crisis, May-14 coup); 2015 hump to ~7% is a real-terms artifact of negative CPI (oil collapse)"
+    }
+   ],
+   "trigger": null,
+   "transmission_channels": [],
+   "how_thai_markets_moved": null,
+   "sources": [],
+   "notes": "trigger/channels/markets filled in Phase B2 (research pass). Dating note: phase rationale says 'deposit-insurance cap cut (Aug-11)' (user text, preserved verbatim); per sources the phase-down began Aug 2011 and the 50M THB cap took effect 11 Aug 2012 \u2014 correction approved by user 2026-07-10 (see crisis-narratives.md)."
+  },
+  {
+   "crisis_id": "covid_2020",
+   "name": "COVID-19",
+   "macro_window": {
+    "start": "2020-01",
+    "end": "2021-12"
+   },
+   "phases": [
+    {
+     "start": "2020-01",
+     "end": "2020-02",
+     "category": "crisis_pre",
+     "rationale": "Outbreak hits from Jan-20; real broad money still ~2.7-2.9%"
+    },
+    {
+     "start": "2020-03",
+     "end": "2021-02",
+     "category": "crisis",
+     "rationale": "Lockdowns: precautionary deposit surge + transfers + near-zero inflation; growth peaks 14.4% (May-20)"
+    },
+    {
+     "start": "2021-03",
+     "end": "2021-12",
+     "category": "recovery",
+     "rationale": "Surge unwinds sharply (base effects) back to ~2-4%"
+    }
+   ],
+   "trigger": null,
+   "transmission_channels": [],
+   "how_thai_markets_moved": null,
+   "sources": [],
+   "notes": "trigger/channels/markets filled in Phase B2 (research pass)"
+  },
+  {
+   "crisis_id": "inflation_stall_2022",
+   "name": "2022-23 inflation shock & stall",
+   "macro_window": {
+    "start": "2022-01",
+    "end": "2025-06"
+   },
+   "phases": [
+    {
+     "start": "2022-01",
+     "end": "2022-04",
+     "category": "crisis_pre",
+     "rationale": "Global tightening + Ukraine-war CPI surge begins; real growth weakening (0-2%) but not yet contracting"
+    },
+    {
+     "start": "2022-05",
+     "end": "2023-12",
+     "category": "crisis",
+     "rationale": "Real contraction (to -2.3%) as CPI peaks ~8%, then ~1-2%: deposit migration, weak credit - lowest sustained growth since 2000"
+    },
+    {
+     "start": "2024-01",
+     "end": "2025-06",
+     "category": "recovery",
+     "rationale": "Gradual climb 2% -> ~3.8%"
+    }
+   ],
+   "trigger": null,
+   "transmission_channels": [],
+   "how_thai_markets_moved": null,
+   "sources": [],
+   "notes": "trigger/channels/markets filled in Phase B2 (research pass)"
+  }
+ ],
+ "baseline_periods": [
+  {
+   "start": "2006-01",
+   "end": "2007-07",
+   "episode": "Pre-GFC baseline",
+   "rationale": "Growth mostly 2-6%"
+  },
+  {
+   "start": "2016-01",
+   "end": "2019-12",
+   "episode": "Mid-decade baseline",
+   "rationale": "Stable ~2.5-5% real growth"
+  },
+  {
+   "start": "2025-07",
+   "end": "2026-04",
+   "episode": "Current baseline",
+   "rationale": "Back in band (3.6-5.4%); Apr-26 dip to 2.7% is a single-month wiggle"
+  }
+ ]
+}
